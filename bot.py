@@ -34,7 +34,7 @@ FIRST_RUN_HOURS = float(os.environ.get("FIRST_RUN_HOURS", "6"))  # first run onl
 BATCH_SIZE = 8                # items per AI request
 MAX_AI_CALLS = 8              # per run (free tier ~150 requests/day)
 MAX_POSTS = 30                # per run, the rest waits for the next run
-KEEP_DAYS = 10
+KEEP_DAYS = 45                # Liquipedia rows are checked for 30 days
 UA = "Mozilla/5.0 (compatible; ArabEsportsBot/1.0)"
 
 ESPORTS_RE = re.compile("|".join(re.escape(w) for w in S.ESPORTS_WORDS), re.I)
@@ -149,71 +149,155 @@ def parse_feed(name, url, lang):
 
 # ------------------------------------------------------------------ Liquipedia
 LQ_UA = "ArabEsportsNewsBot/1.0 (GitHub Actions; Discord news feed)"
+LQ_PER_RUN = 6
+ARAB_FLAGS = {"sa", "ae", "eg", "jo", "kw", "qa", "bh", "om", "iq", "lb", "sy", "ps",
+              "ma", "dz", "tn", "ly", "sd", "ye", "mr"}
+MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August",
+          "September", "October", "November", "December"]
+QUARTERS = ["1st", "2nd", "3rd", "4th"]
 
 
-def lq_text(cell):
-    m = re.search(r'title="([^"]+)"', cell)
-    if m:
-        return html.unescape(m.group(1))
-    return clean(cell, 80) or "?"
+def lq_titles(now):
+    out = []
+    prev = (now.replace(day=1) - timedelta(days=1))
+    for d in (now, prev):
+        for base in ("Player Transfers", "Transfers"):
+            out.append("%s/%d/%s" % (base, d.year, MONTHS[d.month - 1]))
+            out.append("%s/%d/%s Quarter" % (base, d.year, QUARTERS[(d.month - 1) // 3]))
+    return list(dict.fromkeys(out))
+
+
+def lq_get(url):
+    for attempt in range(3):
+        req = urllib.request.Request(url, headers={"User-Agent": LQ_UA, "Accept-Encoding": "gzip"})
+        try:
+            with urllib.request.urlopen(req, timeout=30) as r:
+                raw = r.read()
+                if r.headers.get("Content-Encoding") == "gzip":
+                    import gzip
+                    raw = gzip.decompress(raw)
+                return json.loads(raw.decode("utf-8"))
+        except urllib.error.HTTPError as e:
+            if e.code == 429 and attempt < 2:
+                time.sleep(15 * (attempt + 1))
+                continue
+            raise
+
+
+def split_params(body):
+    parts, depth, cur, i = [], 0, "", 0
+    while i < len(body):
+        two = body[i:i + 2]
+        if two in ("{{", "[["):
+            depth += 1; cur += two; i += 2; continue
+        if two in ("}}", "]]"):
+            depth -= 1; cur += two; i += 2; continue
+        ch = body[i]
+        if ch == "|" and depth == 0:
+            parts.append(cur); cur = ""
+        else:
+            cur += ch
+        i += 1
+    parts.append(cur)
+    out = {}
+    for p in parts:
+        if "=" in p:
+            k, v = p.split("=", 1)
+            out[k.strip().lower()] = v.strip()
+    return out
+
+
+def transfer_rows(text):
+    text = re.sub(r"<!--.*?-->", "", text, flags=re.S)
+    rows, i = [], 0
+    while True:
+        i = text.find("{{Transfer Row", i)
+        if i < 0:
+            return rows
+        depth, j = 0, i
+        while j < len(text):
+            if text.startswith("{{", j):
+                depth += 1; j += 2
+            elif text.startswith("}}", j):
+                depth -= 1; j += 2
+                if depth == 0:
+                    break
+            else:
+                j += 1
+        rows.append(split_params(text[i + len("{{Transfer Row"):j - 2]))
+        i = j
+
+
+def team_name(v):
+    v = re.sub(r"\{\{[^}]*\}\}", "", v or "").strip()
+    return v.title() if v else "None"
 
 
 def liquipedia_transfers(wiki, game):
-    url = "https://liquipedia.net/%s/api.php?action=parse&page=Portal:Transfers&prop=text&format=json" % wiki
-    req = urllib.request.Request(url, headers={"User-Agent": LQ_UA, "Accept-Encoding": "gzip"})
+    from urllib.parse import quote
+    now = datetime.now(timezone.utc)
+    titles = "|".join(lq_titles(now))
+    url = ("https://liquipedia.net/%s/api.php?action=query&prop=revisions&rvprop=content"
+           "&rvslots=main&format=json&titles=%s" % (wiki, quote(titles)))
     try:
-        with urllib.request.urlopen(req, timeout=30) as r:
-            raw = r.read()
-            if r.headers.get("Content-Encoding") == "gzip":
-                import gzip
-                raw = gzip.decompress(raw)
-        page = json.loads(raw.decode("utf-8"))["parse"]["text"]["*"]
+        data = lq_get(url)
     except Exception as e:  # noqa
         log("  ! liquipedia failed:", wiki, type(e).__name__, str(e)[:80])
-        return []
-    arab_c = set(S.ARAB_COUNTRIES)
+        return None
     arab_t = re.compile(r"\b(?:%s)\b" % "|".join(re.escape(t) for t in S.ARAB_TEAMS), re.I)
     items = []
-    for row in page.split('class="divRow')[1:]:
-        date = re.search(r'divCell Date">([^<]+)<', row)
-        name_cell = re.search(r'divCell Name">(.*?)</div></div>', row, re.S)
-        old = re.search(r'divCell Team OldTeam">(.*?)<div class="divCell Icon', row, re.S)
-        new = re.search(r'divCell Team NewTeam">(.*?)<div class="divCell (?:Ref|Empty)', row, re.S)
-        if not (date and name_cell and old and new):
+    for page in data.get("query", {}).get("pages", {}).values():
+        if "revisions" not in page:
             continue
-        players = re.findall(r'<img alt="([^"]*)"[^>]*>.*?<span class="name"[^>]*><a href="([^"]+)" title="[^"]*">([^<]+)</a>',
-                             name_cell.group(1), re.S)
-        if not players:
-            continue
-        old_t, new_t = lq_text(old.group(1)), lq_text(new.group(1))
-        countries = {p[0] for p in players}
-        if not (countries & arab_c or arab_t.search(old_t + " | " + new_t)):
-            continue
-        refs = re.findall(r'class="external text" href="([^"]+)"', row)
-        link = refs[0] if refs else "https://liquipedia.net" + players[0][1]
-        who = ", ".join("%s (%s)" % (html.unescape(p[2]), p[0]) for p in players)
-        title = "%s transfer: %s | %s -> %s" % (game, who, old_t, new_t)
-        d = parse_date(date.group(1).strip() + "T12:00:00+00:00")
-        items.append({
-            "title": title[:300], "link": link,
-            "desc": "Confirmed Liquipedia transfer. Game: %s. Date: %s. Players: %s. From: %s. To: %s." % (
-                game, date.group(1).strip(), who, old_t, new_t),
-            "publisher": "Liquipedia", "feed": "Liquipedia", "lang": "en", "date": d, "image": None,
-            "uid": "lq:%s:%s:%s:%s" % (wiki, date.group(1).strip(), who, new_t),
-        })
+        for r in transfer_rows(page["revisions"][0]["slots"]["main"].get("*", "")):
+            players = []
+            for n in [""] + [str(k) for k in range(2, 16)]:
+                nm = r.get("name" + n)
+                if nm:
+                    players.append((nm, r.get("flag" + n, "").lower()))
+            date = r.get("date", "")[:10]
+            if not players or not re.match(r"\d{4}-\d{2}-\d{2}$", date):
+                continue
+            old_t, new_t = team_name(r.get("team1")), team_name(r.get("team2"))
+            flags = {f for _, f in players}
+            if not (flags & ARAB_FLAGS or arab_t.search(old_t + " | " + new_t)):
+                continue
+            role = " / ".join(x for x in (r.get("role1"), r.get("role2")) if x)
+            m = re.search(r"url=([^|}\s]+)", r.get("ref", ""))
+            link = m.group(1) if m else "https://liquipedia.net/%s/%s" % (wiki, quote(players[0][0].replace(" ", "_")))
+            who = ", ".join("%s (%s)" % (nm, f.upper() or "?") for nm, f in players)
+            title = "%s transfer: %s | %s -> %s%s" % (game, who, old_t, new_t, (" [%s]" % role) if role else "")
+            items.append({
+                "title": title[:300], "link": link,
+                "desc": "Confirmed Liquipedia transfer. Game: %s. Date: %s. Players (country code): %s. From: %s. To: %s.%s" % (
+                    game, date, who, old_t, new_t, (" Role: %s." % role) if role else ""),
+                "publisher": "Liquipedia", "feed": "Liquipedia", "lang": "en",
+                "date": parse_date(date + "T12:00:00+00:00"), "image": None,
+                "uid": "lq:%s:%s:%s:%s" % (wiki, date, who, new_t),
+            })
     return items
 
 
 def liquipedia_round(st):
     wikis = S.LIQUIPEDIA_WIKIS
     start = st.get("lq_index", 0) % len(wikis)
-    pick = [wikis[(start + k) % len(wikis)] for k in range(min(S.LIQUIPEDIA_PER_RUN, len(wikis)))]
+    pick = [wikis[(start + k) % len(wikis)] for k in range(min(LQ_PER_RUN, len(wikis)))]
     st["lq_index"] = (start + len(pick)) % len(wikis)
     out = []
     for n, (wiki, game) in enumerate(pick):
         if n:
-            time.sleep(31)      # Liquipedia API rule: one parse request per 30 seconds
+            time.sleep(3)       # Liquipedia API rule: max one request per 2 seconds
         got = liquipedia_transfers(wiki, game)
+        if got is None:
+            continue
+        seeded = st.setdefault("lq_seeded", [])
+        if wiki not in seeded:
+            # first time on this wiki: remember existing rows, post only rows added later
+            for it in got:
+                st["seen"][item_id(it)] = time.time()
+            seeded.append(wiki)
+            log("  Liquipedia %s: first visit, %d existing Arab transfers saved" % (wiki, len(got)))
+            continue
         log("  Liquipedia %s: %d Arab transfers" % (wiki, len(got)))
         out += got
     return out
@@ -249,7 +333,7 @@ def collect(st, first_run):
             key = title_key(it["title"])
             if it["id"] in st["seen"] or it["id"] in run_ids or key in seen_titles or key in run_titles:
                 continue
-            age_limit = max(max_age, timedelta(hours=72)) if it["feed"] == "Liquipedia" else max_age
+            age_limit = timedelta(days=30) if it["feed"] == "Liquipedia" else max_age
             if it["date"] and now - it["date"] > age_limit:
                 continue
             if any(b.lower() in it["publisher"].lower() for b in S.BLOCKED_PUBLISHERS):
@@ -314,16 +398,26 @@ def ai_request(messages, model):
         "Accept": "application/json",
     })
     try:
-        with urllib.request.urlopen(req, timeout=90) as r:
-            data = json.loads(r.read().decode("utf-8"))
+        with urllib.request.urlopen(req, timeout=120) as r:
+            raw = r.read()
+            if r.headers.get("Content-Encoding") == "gzip":
+                import gzip
+                raw = gzip.decompress(raw)
+            raw = raw.decode("utf-8", "replace")
     except urllib.error.HTTPError as e:
         msg = e.read().decode("utf-8", "replace")[:300]
         if e.code == 429:
             raise RateLimited(msg)
         raise RuntimeError("HTTP %s: %s" % (e.code, msg))
-    content = data["choices"][0]["message"]["content"]
-    content = re.sub(r"^```(?:json)?|```$", "", content.strip()).strip()
-    return json.loads(content)
+    try:
+        data = json.loads(raw)
+        content = data["choices"][0]["message"]["content"] or ""
+    except (ValueError, KeyError, IndexError, TypeError):
+        raise RuntimeError("bad response: %r" % raw[:300])
+    m = re.search(r"\{.*\}", content, re.S)
+    if not m:
+        raise RuntimeError("no JSON in content: %r" % content[:300])
+    return json.loads(m.group(0))
 
 
 def ai_judge(batch, recent):
