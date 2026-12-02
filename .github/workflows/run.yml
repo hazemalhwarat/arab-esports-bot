@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
   models: read
 
 concurrency:
@@ -16,22 +17,34 @@ concurrency:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 350
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Run bot
+      - name: Run bot every 20 minutes
         env:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python bot.py
-      - name: Save state
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add state/seen.json
-          git diff --cached --quiet || git commit -m "Update seen items"
-          git pull --rebase -q || true
-          git push || true
+          end=$(( $(date +%s) + 320*60 ))
+          while true; do
+            start=$(date +%s)
+            git pull --rebase -q || true
+            timeout 15m python bot.py || echo "bot run failed"
+            git add state/seen.json
+            git diff --cached --quiet || git commit -q -m "Update seen items"
+            git push -q || (git pull --rebase -q && git push -q) || true
+            next=$(( start + 1200 ))
+            if [ $next -ge $end ]; then break; fi
+            now=$(date +%s)
+            if [ $next -gt $now ]; then sleep $(( next - now )); fi
+          done
+      - name: Start next loop
+        if: success() || failure()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh workflow run run.yml --ref main -R ${{ github.repository }}
