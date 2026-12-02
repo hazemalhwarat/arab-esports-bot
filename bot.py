@@ -20,6 +20,7 @@ from datetime import datetime, timezone, timedelta
 from email.utils import parsedate_to_datetime
 
 import sources as S
+import tracker
 
 WEBHOOK = os.environ.get("DISCORD_WEBHOOK_URL", "").strip()
 GH_TOKEN = os.environ.get("GITHUB_TOKEN", "").strip()
@@ -267,6 +268,9 @@ def liquipedia_transfers(wiki, game):
             link = m.group(1) if m else "https://liquipedia.net/%s/%s" % (wiki, quote(players[0][0].replace(" ", "_")))
             who = ", ".join("%s (%s)" % (nm, f.upper() or "?") for nm, f in players)
             title = "%s transfer: %s | %s -> %s%s" % (game, who, old_t, new_t, (" [%s]" % role) if role else "")
+            who_ar = "، ".join("%s (%s)" % (nm, tracker.FLAG_AR.get(f, f.upper() or "?")) for nm, f in players)
+            ar = lambda t: "بدون فريق" if t in ("None", "") else t
+            title_ar = "🔁 %s: %s من %s إلى %s" % (game, who_ar, ar(old_t), ar(new_t))
             items.append({
                 "title": title[:300], "link": link,
                 "desc": "Confirmed Liquipedia transfer. Game: %s. Date: %s. Players (country code): %s. From: %s. To: %s.%s" % (
@@ -274,6 +278,8 @@ def liquipedia_transfers(wiki, game):
                 "publisher": "Liquipedia", "feed": "Liquipedia", "lang": "en",
                 "date": parse_date(date + "T12:00:00+00:00"), "image": None,
                 "uid": "lq:%s:%s:%s:%s" % (wiki, date, who, new_t),
+                "title_ar": title_ar, "summary_ar": "انتقال مؤكد في Liquipedia بتاريخ %s%s." % (
+                    tracker.ar_date(date), ("، الدور: %s" % role) if role else ""), "game": game,
             })
     return items
 
@@ -451,8 +457,9 @@ def keyword_judge(it):
     """Fallback when AI is unavailable: strict keyword rules, original title."""
     text = it["title"] + " " + it["desc"]
     if it["feed"] == "Liquipedia":
-        return {"id": it["id"], "keep": True, "category": "انتقالات", "game": "", "title_ar": it["title"],
-                "summary_ar": "", "entities": [], "importance": 1, "duplicate_of": None, "fallback": True}
+        return {"id": it["id"], "keep": True, "category": "انتقالات", "game": it.get("game", ""),
+                "title_ar": it.get("title_ar") or it["title"], "summary_ar": it.get("summary_ar", ""),
+                "entities": [], "importance": 1, "duplicate_of": None, "fallback": True, "liquipedia": True}
     if re.search(r"فالكونز|تويستد|Team Falcons|Twisted Minds|Esports World Cup|Esports Nations Cup", text, re.I):
         return {"id": it["id"], "keep": True, "category": "عام", "game": "", "title_ar": it["title"],
                 "summary_ar": "", "entities": [], "importance": 1, "duplicate_of": None, "fallback": True}
@@ -475,7 +482,7 @@ def post_discord(it, j):
     if imp >= 3:
         title = "🔴 عاجل | " + title
     desc = (j.get("summary_ar") or "").strip()
-    if it["lang"] == "en" and not j.get("fallback"):
+    if it["lang"] == "en" and not j.get("fallback") and it["feed"] != "Liquipedia":
         desc = (desc + "\n\n" if desc else "") + "> " + it["title"][:250]
     fields = [{"name": "التصنيف", "value": cat, "inline": True}]
     if j.get("game"):
@@ -495,9 +502,13 @@ def post_discord(it, j):
         embed["timestamp"] = it["date"].astimezone(timezone.utc).isoformat()
     if it.get("image"):
         embed["thumbnail"] = {"url": it["image"]}
+    return send_embed(embed)
+
+
+def send_embed(embed):
     body = {"username": "إيسبورت عربي", "embeds": [embed], "allowed_mentions": {"parse": []}}
     if DRY_RUN:
-        log("  [DRY] %s | %s | %s" % (cat, title, it["link"][:80]))
+        log("  [DRY] %s | %s" % (embed["title"], embed.get("url", "")[:80]))
         return True
     data = json.dumps(body, ensure_ascii=False).encode("utf-8")
     for attempt in range(4):
@@ -581,6 +592,13 @@ def main():
         if ok:
             st["seen"][it["id"]] = now
             st["titles"].append([it["key"], now])
+    if os.environ.get("NO_LIQUIPEDIA") != "1":
+        log("Liquipedia tournaments...")
+        try:
+            n = tracker.run(st, lambda e: send_embed(e) and (time.sleep(1.2) or True))
+            posted += n
+        except Exception as e:  # noqa  - never lose the news state because of the tracker
+            log("  ! tracker error:", type(e).__name__, str(e)[:200])
     if not DRY_RUN:
         save_state(st)
     log("Done. judged=%d posted=%d ai_calls=%d" % (len(judged), posted, calls))
