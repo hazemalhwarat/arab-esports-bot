@@ -2,7 +2,7 @@ name: Arab esports news
 
 on:
   schedule:
-    - cron: "2,22,42 * * * *"
+    - cron: "7,27,47 * * * *"
   workflow_dispatch:
 
 permissions:
