@@ -98,7 +98,7 @@ BLOCKED_PUBLISHERS = ["UA.NEWS", "ua.news"]
 
 # Titles containing any of these are dropped (betting, predictions, live-score pages)
 BLOCKED_TITLE_WORDS = [
-    "Prediction Market", "Prediction", "Betting", "Odds", "Bet ", "Casino",
+    "Prediction Market", "Prediction", "Betting", "Odds", "Bet ", "Casino", "Schedule and Results",
     "مراهنات", "مراهنة", "رهان", "كازينو", "النتيجة المباشرة", "بث مباشر",
 ]
 
