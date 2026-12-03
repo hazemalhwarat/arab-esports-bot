@@ -40,7 +40,7 @@ UA = "Mozilla/5.0 (compatible; ArabEsportsBot/1.0)"
 
 ESPORTS_RE = re.compile("|".join(re.escape(w) for w in S.ESPORTS_WORDS), re.I)
 ARAB_RE = re.compile(r"\b(?:%s)" % "|".join(re.escape(w) for w in S.ARAB_WORDS), re.I)
-BLOCKED_RE = re.compile("|".join(re.escape(w) for w in S.BLOCKED_TITLE_WORDS), re.I)
+BLOCKED_RE = re.compile("|".join(re.escape(w) for w in S.BLOCKED_TITLE_WORDS) + r"|\b\d{1,2}–\d{1,2}\b[^|]{0,60}\|", re.I)  # also auto score pages (old matches re-dated by Google News)
 ARABIC_CHARS = re.compile(r"[؀-ۿ]")
 
 
