@@ -27,6 +27,7 @@ jobs:
         env:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          NEWS_BOT_TOKEN: ${{ secrets.NEWS_BOT_TOKEN }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -38,6 +39,14 @@ jobs:
             git add state/seen.json
             git diff --cached --quiet || git commit -q -m "Update seen items"
             git push -q || (git pull --rebase -q && git push -q) || true
+            # Start the private esports news bot about every 3 hours (skipped if NEWS_BOT_TOKEN is not set; errors are ignored)
+            if [ -n "$NEWS_BOT_TOKEN" ]; then
+              last=$(GH_TOKEN="$NEWS_BOT_TOKEN" gh api "repos/hazemalhwarat/esports-news-bot-memory/actions/workflows/news.yml/runs?per_page=1" --jq '.workflow_runs[0].created_at' 2>/dev/null || true)
+              last_s=$(date -d "${last:-1970-01-01T00:00:00Z}" +%s 2>/dev/null || echo 0)
+              if [ $(( $(date +%s) - last_s )) -ge 10200 ]; then
+                GH_TOKEN="$NEWS_BOT_TOKEN" gh workflow run news.yml --ref master -R hazemalhwarat/esports-news-bot-memory && echo "news bot started" || echo "news bot start failed"
+              fi
+            fi
             next=$(( start + 1200 ))
             if [ $next -ge $end ]; then break; fi
             now=$(date +%s)
