@@ -208,7 +208,8 @@
 "e6ef9541885ff1d5": 1796276464.688162,
 "33f068136818b2a4": 1796280064.245847,
 "3218e10ec50237a2": 1796283664.9251583,
-"ccfa7214396fde42": 1796283664.9251583
+"ccfa7214396fde42": 1796283664.9251583,
+"7d8bfad26d9f350f": 1796287265.3474264
 },
 "titles": [
 [
@@ -706,6 +707,10 @@
 [
 "g2 esports vs furia 1 0 esports world cup 2025 group stage",
 1796283664.9251583
+],
+[
+"7 شركات اردنيه بين افضل 30 شركه لصناعه الالعاب الالكترونيه في المنطقه لعام 2026",
+1796287265.3474264
 ]
 ],
 "recent": [
@@ -749,7 +754,7 @@
 "Romania vs Lithuania 0–1 | Esports Nations Cup 2026 EU East Qualifier Round 5",
 "G2 Esports vs FURIA 1–0 | Esports World Cup 2025 Group Stage"
 ],
-"lq_index": 2,
+"lq_index": 8,
 "lq_seeded": [
 "rocketleague",
 "pubgmobile",
@@ -789,7 +794,7 @@
 "type": "Offline",
 "prize": "1,000,000",
 "status": "upcoming",
-"seen_at": 1796286114.3867793,
+"seen_at": 1796287315.9707334,
 "arab": {
 "Team Falcons": []
 },
@@ -826,7 +831,7 @@
 "type": "Offline",
 "prize": "1,250,000",
 "status": "upcoming",
-"seen_at": 1796286114.4036644,
+"seen_at": 1796287315.9879594,
 "arab": {},
 "names": []
 },
@@ -846,7 +851,7 @@
 "type": "Offline",
 "prize": "1,000,000",
 "status": "upcoming",
-"seen_at": 1796286114.418121,
+"seen_at": 1796287316.0026705,
 "arab": {
 "Team Falcons": []
 },
@@ -883,7 +888,7 @@
 "type": "Offline",
 "prize": "500,000",
 "status": "upcoming",
-"seen_at": 1796286114.435571,
+"seen_at": 1796287316.0203738,
 "arab": {},
 "names": [
 "1w Team",
@@ -917,7 +922,7 @@
 "type": "Offline",
 "prize": "1,250,000",
 "status": "ongoing",
-"seen_at": 1796286114.4584754,
+"seen_at": 1796287316.0435395,
 "arab": {
 "Team Falcons": []
 },
@@ -972,7 +977,7 @@
 "type": "Offline",
 "prize": "100,000",
 "status": "concluded",
-"seen_at": 1796286114.4775531,
+"seen_at": 1796287316.0621696,
 "arab": {},
 "names": [
 "Luminosity",
@@ -1002,7 +1007,7 @@
 "type": "Offline",
 "prize": "1,000,000",
 "status": "done",
-"seen_at": 1796286114.4929767,
+"seen_at": 1796287316.077464,
 "arab": {
 "Team Falcons": []
 },
@@ -1033,7 +1038,7 @@
 "type": "Offline",
 "prize": "1,250,000",
 "status": "done",
-"seen_at": 1796286114.5192192,
+"seen_at": 1796287316.1036825,
 "arab": {
 "Team Falcons": []
 },
@@ -1070,7 +1075,7 @@
 "type": "Offline",
 "prize": "1,250,000",
 "status": "concluded",
-"seen_at": 1796286114.5523648,
+"seen_at": 1796287316.1365302,
 "arab": {},
 "names": [
 "Team Spirit",
@@ -1105,7 +1110,7 @@
 "type": "Offline",
 "prize": "100,000",
 "status": "concluded",
-"seen_at": 1796286114.5699077,
+"seen_at": 1796287316.1539285,
 "arab": {},
 "names": [
 "IC Esports",
@@ -1133,7 +1138,7 @@
 "type": "Offline",
 "prize": "100,000",
 "status": "concluded",
-"seen_at": 1796286114.585611,
+"seen_at": 1796287316.1696224,
 "arab": {},
 "names": [
 "BIG",
@@ -1162,7 +1167,7 @@
 "type": "Offline",
 "prize": "1,000,000",
 "status": "done",
-"seen_at": 1796286114.600031,
+"seen_at": 1796287316.1839387,
 "arab": {
 "Team Falcons": []
 },
@@ -1194,7 +1199,7 @@
 "type": "Offline",
 "prize": "1,000,000",
 "status": "done",
-"seen_at": 1796286114.6306744,
+"seen_at": 1796287316.2143915,
 "arab": {
 "Team Falcons": []
 },
@@ -1231,7 +1236,7 @@
 "type": "Offline",
 "prize": "100,000",
 "status": "concluded",
-"seen_at": 1796286114.6443946,
+"seen_at": 1796287316.2280827,
 "arab": {},
 "names": [
 "FaZe Clan",
@@ -1258,7 +1263,7 @@
 "type": "Offline",
 "prize": "100,000",
 "status": "concluded",
-"seen_at": 1796286114.6533563,
+"seen_at": 1796287316.2369273,
 "arab": {},
 "names": [
 "Alliance",
@@ -1287,7 +1292,7 @@
 "type": "Offline",
 "prize": "100,000",
 "status": "done",
-"seen_at": 1796286114.6700814,
+"seen_at": 1796287316.253597,
 "arab": {
 "INFINITE": [
 "kyuubii"
@@ -1322,7 +1327,7 @@
 "type": "Offline",
 "prize": "500,000",
 "status": "concluded",
-"seen_at": 1796286114.6894739,
+"seen_at": 1796287316.2729816,
 "arab": {},
 "names": [
 "Team Vitality",
@@ -1349,7 +1354,7 @@
 "type": "Online",
 "prize": "90000",
 "status": "upcoming",
-"seen_at": 1796286195.2396917,
+"seen_at": 1796287365.854365,
 "arab": {},
 "names": [
 "BBL Esports",
@@ -1371,7 +1376,7 @@
 "type": "Offline",
 "prize": "",
 "status": "upcoming",
-"seen_at": 1796286195.2468517,
+"seen_at": 1796287365.8612528,
 "arab": {},
 "names": []
 },
@@ -1391,7 +1396,7 @@
 "type": "Offline",
 "prize": "100,000",
 "status": "upcoming",
-"seen_at": 1796286195.2506206,
+"seen_at": 1796287365.8649216,
 "arab": {
 "Sentinels": [
 "johnqt"
@@ -1422,7 +1427,7 @@
 "type": "Online",
 "prize": "",
 "status": "upcoming",
-"seen_at": 1796286195.2575216,
+"seen_at": 1796287365.8716652,
 "arab": {},
 "names": [
 "Team Secret x BOOM Esports",
@@ -1446,7 +1451,7 @@
 "type": "Offline",
 "prize": "",
 "status": "upcoming",
-"seen_at": 1796286195.2692535,
+"seen_at": 1796287365.8831432,
 "arab": {},
 "names": [
 "All Gamers",
@@ -1473,7 +1478,7 @@
 "type": "Online",
 "prize": "",
 "status": "ongoing",
-"seen_at": 1796286195.279774,
+"seen_at": 1796287365.893322,
 "arab": {
 "F9 EICAR": [
 "Yohpa"
@@ -1514,7 +1519,7 @@
 "type": "Online",
 "prize": "",
 "status": "ongoing",
-"seen_at": 1796286195.300646,
+"seen_at": 1796287365.9128828,
 "arab": {},
 "names": [
 "fluxo w7m",
@@ -1557,7 +1562,7 @@
 "type": "Online",
 "prize": "",
 "status": "ongoing",
-"seen_at": 1796286195.3129277,
+"seen_at": 1796287365.9259624,
 "arab": {
 "Shopify Rebellion Black": [
 "NiSMO"
@@ -1616,7 +1621,7 @@
 "type": "Online",
 "prize": "",
 "status": "ongoing",
-"seen_at": 1796286195.3219886,
+"seen_at": 1796287365.9349902,
 "arab": {
 "No Org No Problem": [],
 "Stallions Esports": [],
@@ -1646,7 +1651,7 @@
 "type": "Online",
 "prize": "",
 "status": "ongoing",
-"seen_at": 1796286195.3277545,
+"seen_at": 1796287365.9406583,
 "arab": {},
 "names": [
 "Eternal Fire",
@@ -1673,7 +1678,7 @@
 "type": "Online/Offline",
 "prize": "",
 "status": "ongoing",
-"seen_at": 1796286195.3359067,
+"seen_at": 1796287365.9487436,
 "arab": {},
 "names": [
 "Nongshim RedForce",
@@ -1700,7 +1705,7 @@
 "type": "Online/Offline",
 "prize": "",
 "status": "ongoing",
-"seen_at": 1796286195.3508008,
+"seen_at": 1796287365.9636962,
 "arab": {},
 "names": [
 "DetonatioN FocusMe",
@@ -1727,7 +1732,7 @@
 "type": "Offline",
 "prize": "",
 "status": "ongoing",
-"seen_at": 1796286195.3621168,
+"seen_at": 1796287365.9748323,
 "arab": {},
 "names": [
 "Any Questions Gaming",
@@ -1762,7 +1767,7 @@
 "type": "Online",
 "prize": "8000",
 "status": "upcoming",
-"seen_at": 1796286124.2469602,
+"seen_at": 1796287325.8513908,
 "arab": {},
 "names": [
 "Animal Now",
@@ -1794,7 +1799,7 @@
 "type": "Online",
 "prize": "8000",
 "status": "upcoming",
-"seen_at": 1796286124.255355,
+"seen_at": 1796287325.8596952,
 "arab": {},
 "names": []
 },
@@ -1814,7 +1819,7 @@
 "type": "Offline",
 "prize": "100000",
 "status": "upcoming",
-"seen_at": 1796286124.271024,
+"seen_at": 1796287325.8748345,
 "arab": {
 "Egypt": []
 },
@@ -1847,7 +1852,7 @@
 "type": "Online & Offline",
 "prize": "150000",
 "status": "upcoming",
-"seen_at": 1796286124.2872124,
+"seen_at": 1796287325.8904405,
 "arab": {},
 "names": [
 "Xtreme Gaming",
@@ -1870,7 +1875,7 @@
 "type": "Online",
 "prize": "500,000",
 "status": "upcoming",
-"seen_at": 1796286124.3217742,
+"seen_at": 1796287325.923627,
 "arab": {},
 "names": []
 },
@@ -1888,7 +1893,7 @@
 "type": "Online & Offline",
 "prize": "750,000",
 "status": "upcoming",
-"seen_at": 1796286124.345473,
+"seen_at": 1796287325.9483902,
 "arab": {},
 "names": [
 "Team Liquid",
@@ -1912,7 +1917,7 @@
 "type": "Online",
 "prize": "750,000",
 "status": "ongoing",
-"seen_at": 1796286124.4076908,
+"seen_at": 1796287326.0084743,
 "arab": {
 "Team Yandex": [
 "ATF"
@@ -2030,7 +2035,7 @@
 "type": "Offline",
 "prize": "3,000,000",
 "status": "ongoing",
-"seen_at": 1796286185.2700603,
+"seen_at": 1796287355.8626158,
 "arab": {
 "4K Esports": [],
 "iKURD Esports": [],
@@ -2101,7 +2106,7 @@
 "type": "Offline",
 "prize": "1500000",
 "status": "ongoing",
-"seen_at": 1796286175.2196507,
+"seen_at": 1796287345.8266597,
 "arab": {
 "Team Falcons": [],
 "Twisted Minds": [],
@@ -2158,7 +2163,7 @@
 "type": "Offline",
 "prize": "27,500",
 "status": "upcoming",
-"seen_at": 1796286256.2188687,
+"seen_at": 1796287385.8223631,
 "arab": {},
 "names": []
 },
@@ -2178,7 +2183,7 @@
 "type": "Offline",
 "prize": "",
 "status": "ongoing",
-"seen_at": 1796286165.2446907,
+"seen_at": 1796287335.8388605,
 "arab": {
 "Twisted Minds": []
 },
@@ -2215,7 +2220,7 @@
 "type": "Online & Offline",
 "prize": "50000",
 "status": "upcoming",
-"seen_at": 1796283883.8283505,
+"seen_at": 1796287398.3461235,
 "arab": {
 "Team Falcons Academy": []
 },
@@ -2251,7 +2256,7 @@
 "type": "Offline",
 "prize": "1,000,000",
 "status": "upcoming",
-"seen_at": 1796283883.8599644,
+"seen_at": 1796287398.377488,
 "arab": {
 "Team Falcons PH": [],
 "Team falcons": []
@@ -2292,7 +2297,7 @@
 "type": "Online & Offline",
 "prize": "48,00,000",
 "status": "ongoing",
-"seen_at": 1796283883.8867924,
+"seen_at": 1796287398.4049573,
 "arab": {},
 "names": [
 "Team Apex Gaming",
@@ -2319,7 +2324,7 @@
 "type": "Online",
 "prize": "",
 "status": "upcoming",
-"seen_at": 1796283888.8775744,
+"seen_at": 1796287403.3819344,
 "arab": {},
 "names": [
 "Stellar Esport",
@@ -2863,7 +2868,7 @@
 "type": "Online",
 "prize": "",
 "status": "upcoming",
-"seen_at": 1796286261.2499425,
+"seen_at": 1796287390.8432693,
 "arab": {},
 "names": []
 },
@@ -2881,7 +2886,7 @@
 "type": "Online",
 "prize": "",
 "status": "upcoming",
-"seen_at": 1796286261.2724962,
+"seen_at": 1796287390.8648343,
 "arab": {},
 "names": []
 },
@@ -2899,7 +2904,7 @@
 "type": "Online",
 "prize": "",
 "status": "upcoming",
-"seen_at": 1796286261.2949653,
+"seen_at": 1796287390.887224,
 "arab": {},
 "names": []
 },
@@ -3023,7 +3028,7 @@
 ]
 }
 },
-"idx": 6,
+"idx": 11,
 "players": {
 "counterstrike": [
 "0samas",
@@ -5209,13 +5214,13 @@
 "mobilelegends": 1796283713.2990608,
 "freefire": 1796284909.898219,
 "fighters": 1796286109.2071452,
-"easportsfc": 1796265441.2369437,
+"easportsfc": 1796287310.8137453,
 "honorofkings": 1796266641.9446354,
 "callofduty": 1796267851.0661445,
 "deadlock": 1796269043.9460497,
 "marvelrivals": 1796270241.456159
 },
-"pidx": 52,
+"pidx": 53,
 "seeded": [
 "counterstrike",
 "valorant",
