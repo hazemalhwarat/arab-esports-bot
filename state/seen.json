@@ -693,7 +693,8 @@
 "c0fee51d356d5ca3": 1797063900.2425756,
 "f4c1960bd2d8d451": 1797065096.0558403,
 "509cb950b14dd10c": 1797066297.2458017,
-"c1acd69ca812cddf": 1797066297.2458017
+"c1acd69ca812cddf": 1797066297.2458017,
+"c4cfbf771f266aab": 1797067495.821298
 },
 "titles": [
 [
@@ -3131,6 +3132,10 @@
 [
 "فريق التطوير compulsion games المملوك سابقا لمايكروسوفت يهنئ استوديو house house بجوائز لعبه big walk",
 1797066297.2458017
+],
+[
+"اسبانيا وايطاليا تتنافسان علي لقب كاس العالم تحت 17 عاما والسنغال وفرنسا علي المركز الثالث",
+1797067495.821298
 ]
 ],
 "recent": [
@@ -3195,7 +3200,7 @@
 "FIFAe announces Tokyo as host of esports World Cup",
 "Team Falcons Academy Misses Out M8 World Championship Due to Visa Issues"
 ],
-"lq_index": 15,
+"lq_index": 2,
 "lq_seeded": [
 "rocketleague",
 "pubgmobile",
@@ -6068,7 +6073,7 @@
 "names": []
 }
 },
-"idx": 1,
+"idx": 6,
 "players": {
 "counterstrike": [
 "0samas",
@@ -8261,7 +8266,7 @@
 "deadlock": 1797050143.5067563,
 "marvelrivals": 1797051340.3269098
 },
-"pidx": 735,
+"pidx": 736,
 "seeded": [
 "counterstrike",
 "valorant",
