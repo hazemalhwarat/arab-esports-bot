@@ -690,7 +690,8 @@
 "13409df1237c67f5": 1797053694.10548,
 "aabfaad604565311": 1797056093.6716564,
 "77cd1cab8241332f": 1797059097.3696659,
-"c0fee51d356d5ca3": 1797063900.2425756
+"c0fee51d356d5ca3": 1797063900.2425756,
+"f4c1960bd2d8d451": 1797065096.0558403
 },
 "titles": [
 [
@@ -3116,6 +3117,10 @@
 [
 "مبيعات لعبه 007 first light تصل حاجز ال5 مليون نسخه",
 1797063900.2425756
+],
+[
+"مشروع لعبه armed fantasia التتمه الروحيه لسلسله wild arms لم يلغي بالكامل و البحث جاري عن ناشر جديد",
+1797065096.0558403
 ]
 ],
 "recent": [
@@ -3180,7 +3185,7 @@
 "FIFAe announces Tokyo as host of esports World Cup",
 "Team Falcons Academy Misses Out M8 World Championship Due to Visa Issues"
 ],
-"lq_index": 3,
+"lq_index": 9,
 "lq_seeded": [
 "rocketleague",
 "pubgmobile",
@@ -6053,7 +6058,7 @@
 "names": []
 }
 },
-"idx": 10,
+"idx": 15,
 "players": {
 "counterstrike": [
 "0samas",
@@ -8246,7 +8251,7 @@
 "deadlock": 1797050143.5067563,
 "marvelrivals": 1797051340.3269098
 },
-"pidx": 733,
+"pidx": 734,
 "seeded": [
 "counterstrike",
 "valorant",
