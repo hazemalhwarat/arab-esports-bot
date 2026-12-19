@@ -1111,7 +1111,8 @@
 "04f5da29e6e77b0e": 1797706478.308073,
 "b9502e6aa335a545": 1797707677.7550266,
 "da39a66a2213d502": 1797711278.7239304,
-"d36a37b54f53933a": 1797714877.2719796
+"d36a37b54f53933a": 1797714877.2719796,
+"0cbbf70c4213a9a1": 1797718901.653551
 },
 "titles": [
 [
@@ -5221,6 +5222,10 @@
 [
 "الدبابنه يظفر ببطوله العالم للرياضات الالكترونيه",
 1797714877.2719796
+],
+[
+"ولي العهد يهنئ الدبابنه بطل العالم للرياضات الالكترونيه",
+1797718901.653551
 ]
 ],
 "recent": [
@@ -5285,7 +5290,7 @@
 "سيف الدبابنة يمنح الأردن ذهبية بطولة العالم للرياضات الإلكترونية",
 "سيف الدين الدبابنة يهدي الأردن لقبًا عالميًا في الرياضات الإلكترونية - قناة ومنصة المشهد"
 ],
-"lq_index": 7,
+"lq_index": 13,
 "lq_seeded": [
 "rocketleague",
 "pubgmobile",
@@ -5325,7 +5330,7 @@
 "type": "Offline",
 "prize": "1,000,000",
 "status": "upcoming",
-"seen_at": 1797717795.3881674,
+"seen_at": 1797718963.0134985,
 "arab": {
 "Team Falcons": []
 },
@@ -5362,7 +5367,7 @@
 "type": "Offline",
 "prize": "1,250,000",
 "status": "upcoming",
-"seen_at": 1797717795.4042566,
+"seen_at": 1797718963.028717,
 "arab": {},
 "names": []
 },
@@ -5382,7 +5387,7 @@
 "type": "Offline",
 "prize": "1,000,000",
 "status": "upcoming",
-"seen_at": 1797717795.419361,
+"seen_at": 1797718963.0429385,
 "arab": {
 "Team Falcons": []
 },
@@ -5456,7 +5461,7 @@
 "type": "Offline",
 "prize": "1,250,000",
 "status": "concluded",
-"seen_at": 1797717795.460203,
+"seen_at": 1797718963.0825717,
 "arab": {
 "Team Falcons": []
 },
@@ -5511,7 +5516,7 @@
 "type": "Offline",
 "prize": "100,000",
 "status": "concluded",
-"seen_at": 1797717795.4754853,
+"seen_at": 1797718963.0975194,
 "arab": {},
 "names": [
 "Luminosity",
@@ -5541,7 +5546,7 @@
 "type": "Offline",
 "prize": "1,000,000",
 "status": "done",
-"seen_at": 1797717795.4884667,
+"seen_at": 1797718963.1096842,
 "arab": {
 "Team Falcons": []
 },
@@ -5572,7 +5577,7 @@
 "type": "Offline",
 "prize": "1,250,000",
 "status": "done",
-"seen_at": 1797717795.510765,
+"seen_at": 1797718963.1306517,
 "arab": {
 "Team Falcons": []
 },
@@ -5609,7 +5614,7 @@
 "type": "Offline",
 "prize": "1,250,000",
 "status": "concluded",
-"seen_at": 1797717795.5388706,
+"seen_at": 1797718963.157343,
 "arab": {},
 "names": [
 "Team Spirit",
@@ -5644,7 +5649,7 @@
 "type": "Offline",
 "prize": "100,000",
 "status": "concluded",
-"seen_at": 1797717795.553392,
+"seen_at": 1797718963.1711361,
 "arab": {},
 "names": [
 "IC Esports",
@@ -5672,7 +5677,7 @@
 "type": "Offline",
 "prize": "100,000",
 "status": "concluded",
-"seen_at": 1797717795.566446,
+"seen_at": 1797718963.183591,
 "arab": {},
 "names": [
 "BIG",
@@ -5701,7 +5706,7 @@
 "type": "Offline",
 "prize": "1,000,000",
 "status": "done",
-"seen_at": 1797717795.5785584,
+"seen_at": 1797718963.195081,
 "arab": {
 "Team Falcons": []
 },
@@ -5733,7 +5738,7 @@
 "type": "Offline",
 "prize": "1,000,000",
 "status": "done",
-"seen_at": 1797717795.6045527,
+"seen_at": 1797718963.219556,
 "arab": {
 "Team Falcons": []
 },
@@ -6391,7 +6396,7 @@
 "type": "Offline",
 "prize": "100000",
 "status": "ongoing",
-"seen_at": 1797717836.4119816,
+"seen_at": 1797718973.0835123,
 "arab": {
 "Egypt": []
 },
@@ -6426,7 +6431,7 @@
 "type": "Online & Offline",
 "prize": "150000",
 "status": "ongoing",
-"seen_at": 1797717836.4618487,
+"seen_at": 1797718973.135665,
 "arab": {},
 "names": [
 "Xtreme Gaming",
@@ -6453,7 +6458,7 @@
 "type": "Online",
 "prize": "500,000",
 "status": "upcoming",
-"seen_at": 1797717836.31245,
+"seen_at": 1797718972.980119,
 "arab": {},
 "names": [
 "Team Liquid",
@@ -6478,7 +6483,7 @@
 "type": "Online & Offline",
 "prize": "750,000",
 "status": "upcoming",
-"seen_at": 1797717836.332114,
+"seen_at": 1797718972.9996483,
 "arab": {},
 "names": [
 "Team Liquid",
@@ -6901,7 +6906,7 @@
 "type": "Offline",
 "prize": "1,000,000",
 "status": "ongoing",
-"seen_at": 1797717887.1508427,
+"seen_at": 1797719023.809417,
 "arab": {
 "Team Falcons PH": [],
 "Team falcons": [],
@@ -6933,7 +6938,7 @@
 "titan esports club ar"
 ],
 "matches_seeded": true,
-"pp_at": 1797696456.8703632
+"pp_at": 1797719060.1361613
 },
 "mobilelegends:ML Masters Series/Season 2": {
 "wiki": "mobilelegends",
@@ -6949,7 +6954,7 @@
 "type": "Online & Offline",
 "prize": "48,00,000",
 "status": "ongoing",
-"seen_at": 1797717887.1708264,
+"seen_at": 1797719023.8289154,
 "arab": {},
 "names": [
 "Team Apex Gaming",
@@ -6976,7 +6981,7 @@
 "type": "Online",
 "prize": "",
 "status": "upcoming",
-"seen_at": 1797698839.0452073,
+"seen_at": 1797719145.1848538,
 "arab": {},
 "names": [
 "Stellar Esport",
@@ -7001,7 +7006,7 @@
 "type": "Offline",
 "prize": "533000",
 "status": "ongoing",
-"seen_at": 1797717877.1316128,
+"seen_at": 1797718982.8106189,
 "arab": {},
 "names": []
 },
@@ -7208,7 +7213,7 @@
 "type": "Online/Offline",
 "prize": "",
 "status": "ongoing",
-"seen_at": 1797717754.1206288,
+"seen_at": 1797718952.7767196,
 "arab": {
 "tx": []
 },
@@ -7410,7 +7415,7 @@
 "type": "Online/Offline",
 "prize": "",
 "status": "ongoing",
-"seen_at": 1797717754.124487,
+"seen_at": 1797718952.780431,
 "arab": {},
 "names": []
 },
@@ -7543,7 +7548,7 @@
 "Racing Club de Strasbourg"
 ],
 "matches_seeded": true,
-"pp_at": 1797696415.8685012
+"pp_at": 1797719018.818654
 },
 "rainbowsix:Six Invitational/2027/Europe and MENA/Open Qualifier 1": {
 "wiki": "rainbowsix",
@@ -7740,7 +7745,7 @@
 "type": "Offline",
 "prize": "252,000",
 "status": "upcoming",
-"seen_at": 1797717877.1059446,
+"seen_at": 1797718982.7857645,
 "arab": {},
 "names": []
 },
@@ -7888,7 +7893,7 @@
 "type": "Offline",
 "prize": "",
 "status": "ongoing",
-"seen_at": 1797717754.1174047,
+"seen_at": 1797718952.7737072,
 "arab": {},
 "names": []
 },
@@ -8061,7 +8066,7 @@
 "type": "Offline",
 "prize": "1,000,000",
 "status": "upcoming",
-"seen_at": 1797717836.343529,
+"seen_at": 1797718973.011018,
 "arab": {},
 "names": []
 },
@@ -8087,7 +8092,7 @@
 "type": "Online/Offline",
 "prize": "1,500,000",
 "status": "ongoing",
-"seen_at": 1797717897.1107023,
+"seen_at": 1797719064.7837207,
 "arab": {
 "Team Falcons": [],
 "Twisted Minds": [],
@@ -8124,7 +8129,7 @@
 "Geekay Esports"
 ],
 "matches_seeded": true,
-"pp_at": 1797697634.187038
+"pp_at": 1797719100.9359763
 },
 "freefire:Free Fire Clash Masters/Brazil/2026/Split 2": {
 "wiki": "freefire",
@@ -8287,7 +8292,7 @@
 "type": "Online",
 "prize": "20000",
 "status": "upcoming",
-"seen_at": 1797717754.115981,
+"seen_at": 1797718952.772342,
 "arab": {},
 "names": [
 "bm80",
@@ -8307,7 +8312,27 @@
 "rainbowsix:Six Invitational/2027/Europe and MENA/Open Qualifier 2": {
 "wiki": "rainbowsix",
 "page": "Six Invitational/2027/Europe and MENA/Open Qualifier 2",
-"sent": [],
+"sent": [
+"part:Les bons garcons",
+"part:Enisorail",
+"part:Project X",
+"part:HOKO MOKO",
+"part:The Cursed Angels",
+"part:Brickomode",
+"part:Earwax",
+"res::5NN:Les bons garcons:2026-12-19T12:00:00+00:00",
+"res::Soul's Heart EU:The Cursed Angels:2026-12-19T12:00:00+00:00",
+"res::Bembouli:Enisorail:2026-12-19T12:00:00+00:00",
+"res::HOKO MOKO:Umpa-Lumpa:2026-12-19T12:00:00+00:00",
+"res::Blue Esport:Project X:2026-12-19T12:00:00+00:00",
+"res::Rebels Gaming:Brickomode:2026-12-19T12:00:00+00:00",
+"res::Earwax:Diggy Diggy Hole:2026-12-19T12:00:00+00:00",
+"res::Les bons garcons:I Risorti:2026-12-19T12:00:00+00:00",
+"res::Enisorail:PGOneeksports:2026-12-19T12:00:00+00:00",
+"res::HOKO MOKO:Project X:2026-12-19T12:00:00+00:00",
+"res::Les bons garcons:MOKOMIX:2026-12-19T12:00:00+00:00",
+"res::Enisorail:Project X:2026-12-19T12:00:00+00:00"
+],
 "name": "Six Invitational 2027: Europe and MENA Open Qualifier 2",
 "game": "Rainbow Six",
 "tier": "A-Tier",
@@ -8318,8 +8343,28 @@
 "type": "Online",
 "prize": "",
 "status": "ongoing",
-"seen_at": 1797697646.5819664,
-"arab": {},
+"seen_at": 1797719113.3239014,
+"arab": {
+"Les bons garcons": [
+"Howxii"
+],
+"Enisorail": [
+"rof"
+],
+"Project X": [
+"Atox",
+"leadjay"
+],
+"HOKO MOKO": [
+"LoNLYq"
+],
+"The Cursed Angels": [],
+"Brickomode": [
+"Rawa",
+"Mxteen"
+],
+"Earwax": []
+},
 "names": [
 "Les bons garcons",
 "MOKOMIX",
@@ -8353,12 +8398,18 @@
 "Brickomode",
 "Bananen Bieger",
 "Earwax"
-]
+],
+"matches_seeded": true
 },
 "rainbowsix:Six Invitational/2027/North America/Open Qualifier 2": {
 "wiki": "rainbowsix",
 "page": "Six Invitational/2027/North America/Open Qualifier 2",
-"sent": [],
+"sent": [
+"part:Castaways",
+"part:Darkzero Academy",
+"res::DRAEVN Esports:Darkzero Academy:2026-12-19T12:00:00+00:00",
+"res::Jogorking it:Castaways:2026-12-19T12:00:00+00:00"
+],
 "name": "Six Invitational 2027: North America Open Qualifier 2",
 "game": "Rainbow Six",
 "tier": "A-Tier",
@@ -8369,9 +8420,50 @@
 "type": "Online",
 "prize": "",
 "status": "ongoing",
-"seen_at": 1797697646.6117358,
-"arab": {},
-"names": []
+"seen_at": 1797719124.0401442,
+"arab": {
+"Castaways": [
+"TPA"
+],
+"Darkzero Academy": [
+"Nugs4k"
+]
+},
+"names": [
+"Outlast",
+"Heuristic Esports",
+"Team Lemons",
+"Lunar Horizon",
+"DRAEVN Esports",
+"Sakura Eclipse",
+"Team Cynical",
+"Jane Juliet",
+"NineFly Esports",
+"KrakenSeas",
+"Belt To Ahhhh Universery",
+"Oni Esports",
+"bubly n co",
+"Matrix Gaming",
+"Castaways",
+"Hakikimori",
+"Fabled EC",
+"Yeah Probably Not",
+"Aquila Esports (Canadian Team)",
+"Donkey Kong Esports",
+"Avengers",
+"GoofyGoobersEsportR6Gaming",
+"Jogorking it",
+"JJ and Co",
+"Cloud9",
+"Jake Allen Esports",
+"For Fun Esports Academy",
+"PhantomGaming",
+"Darkzero Academy",
+"1HP",
+"Hus Hus Hus",
+"George n Co"
+],
+"matches_seeded": true
 },
 "rainbowsix:Six Invitational/2027/South America/Open Qualifier 2": {
 "wiki": "rainbowsix",
@@ -8387,9 +8479,42 @@
 "type": "Online",
 "prize": "",
 "status": "ongoing",
-"seen_at": 1797697646.6435344,
+"seen_at": 1797719127.12211,
 "arab": {},
-"names": []
+"names": [
+"So n da",
+"FaZe Up Next",
+"Griffos E-Sports",
+"Elevate Academy",
+"WoN Academy",
+"Synergy GG",
+"La Chispita",
+"ÍMPETO Esports",
+"FallenCrows",
+"WoN E-sports",
+"LOUD",
+"Petiscozap E-sports",
+"EU PINO TU PINAS",
+"Imperial Esports",
+"Black Dragons",
+"Calvos de Munique",
+"Nexuz eSports",
+"Veras TEAM",
+"Vita Company",
+"Faculdade do Chicoin",
+"NEW GENN",
+"ODIADOS",
+"Sheet",
+"Is Coming",
+"Razah Company",
+"ELSAPATO",
+"Synergy GG Academy",
+"Trufa e Trufados",
+"FACUL DO PELAADS",
+"GRUMEC7",
+"Nerds e Atletas",
+"xerenha"
+]
 },
 "valorant:VCT/2027/Pacific/Kickoff/Last Chance Qualifier": {
 "wiki": "valorant",
@@ -8522,7 +8647,7 @@
 "type": "Offline",
 "prize": "1,250,000",
 "status": "upcoming",
-"seen_at": 1797717795.4345574,
+"seen_at": 1797718963.0571995,
 "arab": {},
 "names": [
 "1w Team",
@@ -8607,7 +8732,7 @@
 "type": "Online",
 "prize": "10000",
 "status": "upcoming",
-"seen_at": 1797717877.1103687,
+"seen_at": 1797718982.7899823,
 "arab": {},
 "names": []
 },
@@ -8625,7 +8750,7 @@
 "type": "Online",
 "prize": "2500",
 "status": "upcoming",
-"seen_at": 1797717877.1121552,
+"seen_at": 1797718982.7916515,
 "arab": {},
 "names": []
 },
@@ -8643,7 +8768,7 @@
 "type": "Online",
 "prize": "2500",
 "status": "upcoming",
-"seen_at": 1797717877.113913,
+"seen_at": 1797718982.79333,
 "arab": {},
 "names": []
 },
@@ -8661,7 +8786,7 @@
 "type": "Online",
 "prize": "19500",
 "status": "upcoming",
-"seen_at": 1797717877.1170924,
+"seen_at": 1797718982.7965255,
 "arab": {},
 "names": []
 },
@@ -8679,7 +8804,7 @@
 "type": "Online",
 "prize": "19500",
 "status": "upcoming",
-"seen_at": 1797717877.1203265,
+"seen_at": 1797718982.7996838,
 "arab": {},
 "names": []
 },
@@ -8697,7 +8822,7 @@
 "type": "Online",
 "prize": "4750",
 "status": "upcoming",
-"seen_at": 1797717877.1221259,
+"seen_at": 1797718982.8013837,
 "arab": {},
 "names": []
 },
@@ -8715,7 +8840,7 @@
 "type": "Online",
 "prize": "19500",
 "status": "upcoming",
-"seen_at": 1797717877.1254487,
+"seen_at": 1797718982.804536,
 "arab": {},
 "names": []
 },
@@ -8733,7 +8858,7 @@
 "type": "Online",
 "prize": "19500",
 "status": "upcoming",
-"seen_at": 1797717877.128597,
+"seen_at": 1797718982.8076468,
 "arab": {},
 "names": []
 },
@@ -8751,7 +8876,7 @@
 "type": "Online",
 "prize": "4750",
 "status": "upcoming",
-"seen_at": 1797717877.1302834,
+"seen_at": 1797718982.8093176,
 "arab": {},
 "names": []
 },
@@ -8843,7 +8968,7 @@
 "type": "Offline",
 "prize": "150,000",
 "status": "upcoming",
-"seen_at": 1797717795.3745034,
+"seen_at": 1797718963.0005665,
 "arab": {},
 "names": []
 },
@@ -8905,7 +9030,7 @@
 "type": "Online",
 "prize": "100,000",
 "status": "upcoming",
-"seen_at": 1797697651.561889,
+"seen_at": 1797719140.138233,
 "arab": {},
 "names": []
 },
@@ -8952,15 +9077,56 @@
 "type": "Online",
 "prize": "",
 "status": "upcoming",
-"seen_at": 1797697646.5608766,
+"seen_at": 1797719113.303532,
 "arab": {},
 "names": [
 "Elevate",
 "The 5"
 ]
+},
+"rainbowsix:Six Invitational/2027/Asia Pacific/North": {
+"wiki": "rainbowsix",
+"page": "Six Invitational/2027/Asia Pacific/North",
+"sent": [],
+"name": "Six Invitational 2027: APAC North Closed Qualifier",
+"game": "Rainbow Six",
+"tier": "A-Tier",
+"sdate": "2026-12-21",
+"edate": "2026-12-21",
+"city": "",
+"country": "Japan",
+"type": "Online",
+"prize": "",
+"status": "upcoming",
+"seen_at": 1797719113.3017452,
+"arab": {},
+"names": [
+"fearx"
+]
+},
+"rainbowsix:Six Invitational/2027/Asia Pacific/Oceania": {
+"wiki": "rainbowsix",
+"page": "Six Invitational/2027/Asia Pacific/Oceania",
+"sent": [],
+"name": "Six Invitational 2027: Oceania Closed Qualifier",
+"game": "Rainbow Six",
+"tier": "A-Tier",
+"sdate": "2026-12-21",
+"edate": "2026-12-21",
+"city": "",
+"country": "Oceania",
+"type": "Online",
+"prize": "",
+"status": "upcoming",
+"seen_at": 1797719113.3056545,
+"arab": {},
+"names": [
+"Demon King Academy",
+"man esports lfo"
+]
 }
 },
-"idx": 7,
+"idx": 12,
 "players": {
 "counterstrike": [
 "0samas",
@@ -11151,9 +11317,9 @@
 "honorofkings": 1797693942.4025466,
 "callofduty": 1797695143.1525965,
 "deadlock": 1797717749.090118,
-"marvelrivals": 1797697543.070507
+"marvelrivals": 1797718947.7665846
 },
-"pidx": 1272,
+"pidx": 1273,
 "seeded": [
 "counterstrike",
 "valorant",
