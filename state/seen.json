@@ -1106,7 +1106,9 @@
 "a406f0f7c82847d2": 1797702877.0487258,
 "52367840524ce9dd": 1797704077.4056602,
 "93684c5665726ec6": 1797704077.4056602,
-"ba6a8871ba780926": 1797705277.4279883
+"ba6a8871ba780926": 1797705277.4279883,
+"3bcc20c7c122f477": 1797706478.308073,
+"04f5da29e6e77b0e": 1797706478.308073
 },
 "titles": [
 [
@@ -5196,10 +5198,17 @@
 [
 "ولي العهد يهنئ الدبابنه بتتويجه بطلا للعالم في كره القدم الالكترونيه فيديو مدار الساعه",
 1797705277.4279883
+],
+[
+"هجمات الكترونيه تضرب aldi وkmart وتكشف بيانات الاف العملاء",
+1797706478.308073
+],
+[
+"سيف الدبابنه يمنح الاردن ذهبيه بطوله العالم للرياضات الالكترونيه",
+1797706478.308073
 ]
 ],
 "recent": [
-"‘Roblox’ Joins The Inaugural Esports Nations Cup With 1v1 FPS Rivals",
 "Roblox RIVALS Joins the Esports Nations Cup 2027 Lineup",
 "RIVALS Joins the Esports Nations Cup 2027: How to Qualify",
 "مؤسسة الرياضات الإلكترونية وRoblox تعلنان شراكة استراتيجية لدعم نمو القطاع في السعودية",
@@ -5258,9 +5267,10 @@
 "الأردني سيف الدين الدبابنة يحرز لقب بطولة العالم للرياضات الإلكترونية في إندونيسيا",
 "Jordan's Saif Al-Dababneh Wins Gold in eFootball at World Esports Championships - The Jordan News Agency",
 "Team Falcons Named Highest-Earning Esports Org of 2026",
-"\"فالكونز\" السعودي .. الأسرع نمواً في نسب المشاهدة عام 2026"
+"\"فالكونز\" السعودي .. الأسرع نمواً في نسب المشاهدة عام 2026",
+"سيف الدبابنة يمنح الأردن ذهبية بطولة العالم للرياضات الإلكترونية"
 ],
-"lq_index": 17,
+"lq_index": 4,
 "lq_seeded": [
 "rocketleague",
 "pubgmobile",
@@ -8935,7 +8945,7 @@
 ]
 }
 },
-"idx": 9,
+"idx": 14,
 "players": {
 "counterstrike": [
 "0samas",
@@ -11128,7 +11138,7 @@
 "deadlock": 1797696344.545579,
 "marvelrivals": 1797697543.070507
 },
-"pidx": 1261,
+"pidx": 1262,
 "seeded": [
 "counterstrike",
 "valorant",
