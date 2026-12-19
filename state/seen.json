@@ -1100,7 +1100,9 @@
 "5eea30187747a692": 1797696297.29672,
 "a3f41525b335efef": 1797696297.29672,
 "be8e3ea7688fbe05": 1797700477.1369452,
-"218af257800e4c44": 1797700477.1369452
+"218af257800e4c44": 1797700477.1369452,
+"2f52e3565491fcdd": 1797701676.450719,
+"d36a5400aabd1fbb": 1797701676.450719
 },
 "titles": [
 [
@@ -5166,10 +5168,17 @@
 [
 "نسخه تجريبيه مجانيه من control resonant وتحديثات تقنيه جديده لالعاب geforce rtx",
 1797700477.1369452
+],
+[
+"فالكونز السعودي الاسرع نموا في نسب المشاهده عام 2026",
+1797701676.450719
+],
+[
+"الامير عمر بن فيصل يهنئ الدبابنه بتتويجه بلقب بطوله العالم للرياضات الالكترونيه",
+1797701676.450719
 ]
 ],
 "recent": [
-"Roblox RIVALS added to the 2027 Esports Nations Cup",
 "‘Roblox’ Joins The Inaugural Esports Nations Cup With 1v1 FPS Rivals",
 "Roblox RIVALS Joins the Esports Nations Cup 2027 Lineup",
 "RIVALS Joins the Esports Nations Cup 2027: How to Qualify",
@@ -5228,9 +5237,10 @@
 "ولي العهد يهنئ لاعب الرياضات الإلكترونية سيف الدين...",
 "الأردني سيف الدين الدبابنة يحرز لقب بطولة العالم للرياضات الإلكترونية في إندونيسيا",
 "Jordan's Saif Al-Dababneh Wins Gold in eFootball at World Esports Championships - The Jordan News Agency",
-"Team Falcons Named Highest-Earning Esports Org of 2026"
+"Team Falcons Named Highest-Earning Esports Org of 2026",
+"\"فالكونز\" السعودي .. الأسرع نمواً في نسب المشاهدة عام 2026"
 ],
-"lq_index": 12,
+"lq_index": 18,
 "lq_seeded": [
 "rocketleague",
 "pubgmobile",
@@ -8905,7 +8915,7 @@
 ]
 }
 },
-"idx": 8,
+"idx": 13,
 "players": {
 "counterstrike": [
 "0samas",
@@ -11098,7 +11108,7 @@
 "deadlock": 1797696344.545579,
 "marvelrivals": 1797697543.070507
 },
-"pidx": 1257,
+"pidx": 1258,
 "seeded": [
 "counterstrike",
 "valorant",
