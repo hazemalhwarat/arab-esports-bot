@@ -1221,7 +1221,8 @@
 "955d36965b10ed45": 1797879489.0197384,
 "58bfa22c3d6175ba": 1797879489.0197384,
 "e5d27e703ac86153": 1797879489.0197384,
-"ac2a794c82d0e185": 1797880689.6531682
+"ac2a794c82d0e185": 1797880689.6531682,
+"20868c9f9de3e343": 1797882530.741793
 },
 "titles": [
 [
@@ -5771,6 +5772,10 @@
 [
 "saudi media forum s 6th edition rescheduled to late 2027 spotlighting ai and esports",
 1797880689.6531682
+],
+[
+"رسميا مارتينيز يخلف بوكيتينو في تدريب المنتخب الاميركي",
+1797882530.741793
 ]
 ],
 "recent": [
@@ -5835,7 +5840,7 @@
 "غلا.. ظهور رابع في الرياضات الإلكترونية",
 "Saudi Media Forum’s 6th edition rescheduled to late 2027, spotlighting AI and Esports"
 ],
-"lq_index": 10,
+"lq_index": 16,
 "lq_seeded": [
 "rocketleague",
 "pubgmobile",
@@ -9934,7 +9939,7 @@
 "names": []
 }
 },
-"idx": 0,
+"idx": 5,
 "players": {
 "counterstrike": [
 "0samas",
@@ -12125,7 +12130,7 @@
 "deadlock": 1797869935.0190783,
 "marvelrivals": 1797871137.2519324
 },
-"pidx": 1415,
+"pidx": 1416,
 "seeded": [
 "counterstrike",
 "valorant",
