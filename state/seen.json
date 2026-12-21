@@ -1223,7 +1223,8 @@
 "e5d27e703ac86153": 1797879489.0197384,
 "ac2a794c82d0e185": 1797880689.6531682,
 "20868c9f9de3e343": 1797882530.741793,
-"d6ee24dead1db657": 1797883730.5187619
+"d6ee24dead1db657": 1797883730.5187619,
+"d6bcab27a0003d3b": 1797887331.0665836
 },
 "titles": [
 [
@@ -5781,6 +5782,10 @@
 [
 "valorant انضمام babybay الي قائمه weibo gaming للعبه",
 1797883730.5187619
+],
+[
+"لا لن تصبح wow token جزءا دائما من world of warcraft",
+1797887331.0665836
 ]
 ],
 "recent": [
@@ -5845,7 +5850,7 @@
 "غلا.. ظهور رابع في الرياضات الإلكترونية",
 "Saudi Media Forum’s 6th edition rescheduled to late 2027, spotlighting AI and Esports"
 ],
-"lq_index": 15,
+"lq_index": 2,
 "lq_seeded": [
 "rocketleague",
 "pubgmobile",
@@ -9944,7 +9949,7 @@
 "names": []
 }
 },
-"idx": 1,
+"idx": 6,
 "players": {
 "counterstrike": [
 "0samas",
@@ -12135,7 +12140,7 @@
 "deadlock": 1797869935.0190783,
 "marvelrivals": 1797871137.2519324
 },
-"pidx": 1419,
+"pidx": 1420,
 "seeded": [
 "counterstrike",
 "valorant",
