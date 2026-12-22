@@ -1228,7 +1228,8 @@
 "49381123e18731c9": 1797889730.3846765,
 "d5f1ffd2cc9e2bba": 1797895730.4654617,
 "0d47ed0f118cfce5": 1797918125.6872048,
-"6e3e396e35bccb9b": 1797918125.6872048
+"6e3e396e35bccb9b": 1797918125.6872048,
+"b7985992dc7a9187": 1797930923.5028043
 },
 "titles": [
 [
@@ -5806,6 +5807,10 @@
 [
 "كيف نبني قصص النجاح في صناعه الالعاب الالكترونيه",
 1797918125.6872048
+],
+[
+"boxing algeria plans professional championship sna",
+1797930923.5028043
 ]
 ],
 "recent": [
@@ -5870,7 +5875,7 @@
 "غلا.. ظهور رابع في الرياضات الإلكترونية",
 "Saudi Media Forum’s 6th edition rescheduled to late 2027, spotlighting AI and Esports"
 ],
-"lq_index": 9,
+"lq_index": 15,
 "lq_seeded": [
 "rocketleague",
 "pubgmobile",
@@ -9969,7 +9974,7 @@
 "names": []
 }
 },
-"idx": 15,
+"idx": 1,
 "players": {
 "counterstrike": [
 "0samas",
@@ -12160,7 +12165,7 @@
 "deadlock": 1797869935.0190783,
 "marvelrivals": 1797871137.2519324
 },
-"pidx": 1456,
+"pidx": 1457,
 "seeded": [
 "counterstrike",
 "valorant",
