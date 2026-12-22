@@ -1229,7 +1229,9 @@
 "d5f1ffd2cc9e2bba": 1797895730.4654617,
 "0d47ed0f118cfce5": 1797918125.6872048,
 "6e3e396e35bccb9b": 1797918125.6872048,
-"b7985992dc7a9187": 1797930923.5028043
+"b7985992dc7a9187": 1797930923.5028043,
+"975873bbdce69a18": 1797935723.9910376,
+"626904c0ad288674": 1797935723.9910376
 },
 "titles": [
 [
@@ -5811,6 +5813,14 @@
 [
 "boxing algeria plans professional championship sna",
 1797930923.5028043
+],
+[
+"handball algeria prepare for world championship with two tests in greece",
+1797935723.9910376
+],
+[
+"honor of kings تطلق تحديث بلا حدود وبطوله kic2026 في جاكرتا",
+1797935723.9910376
 ]
 ],
 "recent": [
@@ -5875,7 +5885,7 @@
 "غلا.. ظهور رابع في الرياضات الإلكترونية",
 "Saudi Media Forum’s 6th edition rescheduled to late 2027, spotlighting AI and Esports"
 ],
-"lq_index": 14,
+"lq_index": 1,
 "lq_seeded": [
 "rocketleague",
 "pubgmobile",
@@ -9974,7 +9984,7 @@
 "names": []
 }
 },
-"idx": 16,
+"idx": 2,
 "players": {
 "counterstrike": [
 "0samas",
@@ -12165,7 +12175,7 @@
 "deadlock": 1797869935.0190783,
 "marvelrivals": 1797871137.2519324
 },
-"pidx": 1460,
+"pidx": 1461,
 "seeded": [
 "counterstrike",
 "valorant",
