@@ -339,7 +339,7 @@ def collect(st, first_run):
             key = title_key(it["title"])
             if it["id"] in st["seen"] or it["id"] in run_ids or key in seen_titles or key in run_titles:
                 continue
-            age_limit = timedelta(days=30) if it["feed"] == "Liquipedia" else max_age
+            age_limit = timedelta(hours=36) if it["feed"] == "Liquipedia" else max_age
             if it["date"] and now - it["date"] > age_limit:
                 continue
             if any(b.lower() in it["publisher"].lower() for b in S.BLOCKED_PUBLISHERS):
@@ -349,7 +349,7 @@ def collect(st, first_run):
             text = it["title"] + " " + it["desc"]
             if not ESPORTS_RE.search(text):
                 continue
-            if it["lang"] == "en" and not ARAB_RE.search(text):
+            if it["lang"] == "en" and it["feed"] != "Liquipedia" and not ARAB_RE.search(text):
                 continue
             run_ids.add(it["id"])
             run_titles.add(key)
