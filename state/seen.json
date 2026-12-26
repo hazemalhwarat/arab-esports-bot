@@ -1438,7 +1438,8 @@
 "4dee9ac7064e68d7": 1798285524.1370015,
 "7cecd34ba6dbd3a9": 1798285524.1370015,
 "acaf9b326f805acc": 1798289316.2115057,
-"eb63762b0582d565": 1798289316.2115057
+"eb63762b0582d565": 1798289316.2115057,
+"8d4e87e90d006e32": 1798291716.0948594
 },
 "titles": [
 [
@@ -6856,6 +6857,10 @@
 [
 "يضم فريق الرياضات الالكترونيه الاول في فيتنام لاعبين اجنبيين من كوريا الجنوبيه",
 1798289316.2115057
+],
+[
+"الامارات تدشن المشوار في غرب اسيا الالكترونيه",
+1798291716.0948594
 ]
 ],
 "recent": [
@@ -6920,7 +6925,7 @@
 "تطمح GAM Esports إلى الارتقاء بالرياضات الإلكترونية الفيتنامية إلى مستوى عالمي.",
 "يضم فريق الرياضات الإلكترونية الأول في فيتنام لاعبين أجنبيين من كوريا الجنوبية."
 ],
-"lq_index": 5,
+"lq_index": 11,
 "lq_seeded": [
 "rocketleague",
 "pubgmobile",
@@ -6960,7 +6965,7 @@
 "type": "Offline",
 "prize": "1,000,000",
 "status": "upcoming",
-"seen_at": 1798290576.7333438,
+"seen_at": 1798291807.7017136,
 "arab": {
 "Team Falcons": []
 },
@@ -6997,7 +7002,7 @@
 "type": "Offline",
 "prize": "1,250,000",
 "status": "upcoming",
-"seen_at": 1798290576.7601824,
+"seen_at": 1798291807.7276268,
 "arab": {},
 "names": []
 },
@@ -7017,7 +7022,7 @@
 "type": "Offline",
 "prize": "1,000,000",
 "status": "upcoming",
-"seen_at": 1798290576.7862108,
+"seen_at": 1798291807.7522511,
 "arab": {
 "Team Falcons": []
 },
@@ -7091,7 +7096,7 @@
 "type": "Offline",
 "prize": "1,250,000",
 "status": "concluded",
-"seen_at": 1798290576.8517747,
+"seen_at": 1798291807.8148963,
 "arab": {
 "Team Falcons": []
 },
@@ -7146,7 +7151,7 @@
 "type": "Offline",
 "prize": "100,000",
 "status": "concluded",
-"seen_at": 1798290576.8736827,
+"seen_at": 1798291807.8373785,
 "arab": {},
 "names": [
 "Luminosity",
@@ -7207,7 +7212,7 @@
 "type": "Offline",
 "prize": "1,250,000",
 "status": "done",
-"seen_at": 1798290576.921155,
+"seen_at": 1798291807.887279,
 "arab": {
 "Team Falcons": []
 },
@@ -7244,7 +7249,7 @@
 "type": "Offline",
 "prize": "1,250,000",
 "status": "concluded",
-"seen_at": 1798290576.9593484,
+"seen_at": 1798291807.9258394,
 "arab": {},
 "names": [
 "Team Spirit",
@@ -7279,7 +7284,7 @@
 "type": "Offline",
 "prize": "100,000",
 "status": "concluded",
-"seen_at": 1798290576.9793253,
+"seen_at": 1798291807.9458787,
 "arab": {},
 "names": [
 "IC Esports",
@@ -7307,7 +7312,7 @@
 "type": "Offline",
 "prize": "100,000",
 "status": "concluded",
-"seen_at": 1798290576.9966576,
+"seen_at": 1798291807.9639726,
 "arab": {},
 "names": [
 "BIG",
@@ -7336,7 +7341,7 @@
 "type": "Offline",
 "prize": "1,000,000",
 "status": "done",
-"seen_at": 1798290577.0129051,
+"seen_at": 1798291807.9802895,
 "arab": {
 "Team Falcons": []
 },
@@ -8061,7 +8066,7 @@
 "type": "Online & Offline",
 "prize": "150000",
 "status": "ongoing",
-"seen_at": 1798290651.8659384,
+"seen_at": 1798291872.8093736,
 "arab": {},
 "names": [
 "Xtreme Gaming",
@@ -8536,7 +8541,7 @@
 "type": "Offline",
 "prize": "1,000,000",
 "status": "ongoing",
-"seen_at": 1798290611.589808,
+"seen_at": 1798291842.5429413,
 "arab": {
 "Team Falcons PH": [],
 "Team falcons": [],
@@ -8636,7 +8641,7 @@
 "type": "Offline",
 "prize": "533000",
 "status": "ongoing",
-"seen_at": 1798290591.6015558,
+"seen_at": 1798291822.5801382,
 "arab": {},
 "names": []
 },
@@ -8672,7 +8677,7 @@
 "type": "Offline",
 "prize": "500000",
 "status": "ongoing",
-"seen_at": 1798290601.7134254,
+"seen_at": 1798291832.6856,
 "arab": {},
 "names": [
 "FPT Polytechnic",
@@ -8711,7 +8716,7 @@
 "type": "Offline",
 "prize": "1,000,000",
 "status": "ongoing",
-"seen_at": 1798290601.660627,
+"seen_at": 1798291832.6239245,
 "arab": {
 "Geekay Esports": [],
 "Natus Vincere": [
@@ -8846,7 +8851,7 @@
 "type": "Online/Offline",
 "prize": "",
 "status": "ongoing",
-"seen_at": 1798290566.5625846,
+"seen_at": 1798291766.5187237,
 "arab": {
 "tx": []
 },
@@ -8865,7 +8870,7 @@
 "fv"
 ],
 "matches_seeded": true,
-"pp_at": 1798285610.738353
+"pp_at": 1798291802.6776206
 },
 "callofduty:Call of Duty League/Season 8/Stage 1/Minor 1": {
 "wiki": "callofduty",
@@ -9048,7 +9053,7 @@
 "type": "Online/Offline",
 "prize": "",
 "status": "ongoing",
-"seen_at": 1798290566.5684493,
+"seen_at": 1798291766.5246553,
 "arab": {},
 "names": []
 },
@@ -9386,7 +9391,7 @@
 "type": "Offline",
 "prize": "252,000",
 "status": "upcoming",
-"seen_at": 1798290591.5620039,
+"seen_at": 1798291822.5324614,
 "arab": {},
 "names": []
 },
@@ -9406,7 +9411,7 @@
 "type": "Offline",
 "prize": "",
 "status": "upcoming",
-"seen_at": 1798288325.130286,
+"seen_at": 1798291877.68986,
 "arab": {
 "Shopify Rebellion": [
 "Massu"
@@ -9445,7 +9450,7 @@
 "type": "Offline",
 "prize": "",
 "status": "upcoming",
-"seen_at": 1798288325.0496957,
+"seen_at": 1798291877.5846834,
 "arab": {},
 "names": [
 "CTBC Flying Oyster",
@@ -9467,7 +9472,7 @@
 "type": "Offline",
 "prize": "",
 "status": "upcoming",
-"seen_at": 1798288325.1092732,
+"seen_at": 1798291877.6633713,
 "arab": {},
 "names": [
 "Fluxo W7M",
@@ -9534,7 +9539,7 @@
 "type": "Offline",
 "prize": "",
 "status": "ongoing",
-"seen_at": 1798290566.557763,
+"seen_at": 1798291766.5137985,
 "arab": {},
 "names": []
 },
@@ -9733,7 +9738,7 @@
 "type": "Online/Offline",
 "prize": "1,500,000",
 "status": "ongoing",
-"seen_at": 1798290621.7887478,
+"seen_at": 1798291852.7690187,
 "arab": {
 "Team Falcons": [],
 "Twisted Minds": [],
@@ -9813,7 +9818,7 @@
 "type": "Offline",
 "prize": "",
 "status": "upcoming",
-"seen_at": 1798288325.0267167,
+"seen_at": 1798291877.5546598,
 "arab": {},
 "names": [
 "Anyone's Legend",
@@ -9858,7 +9863,7 @@
 "type": "Offline",
 "prize": "12,000,000",
 "status": "upcoming",
-"seen_at": 1798290601.6025493,
+"seen_at": 1798291832.5553243,
 "arab": {},
 "names": [
 "AG Super Play",
@@ -9931,7 +9936,7 @@
 "type": "Online",
 "prize": "20000",
 "status": "upcoming",
-"seen_at": 1798290566.5556335,
+"seen_at": 1798291766.5116751,
 "arab": {},
 "names": [
 "bm80",
@@ -10276,7 +10281,7 @@
 "type": "Offline",
 "prize": "",
 "status": "upcoming",
-"seen_at": 1798290601.5850313,
+"seen_at": 1798291832.5346866,
 "arab": {},
 "names": []
 },
@@ -10294,7 +10299,7 @@
 "type": "Offline",
 "prize": "1,250,000",
 "status": "upcoming",
-"seen_at": 1798290576.8129306,
+"seen_at": 1798291807.7771866,
 "arab": {},
 "names": [
 "1w Team",
@@ -10379,7 +10384,7 @@
 "type": "Online",
 "prize": "10000",
 "status": "upcoming",
-"seen_at": 1798290591.5684948,
+"seen_at": 1798291822.5404384,
 "arab": {},
 "names": []
 },
@@ -10397,7 +10402,7 @@
 "type": "Online",
 "prize": "2500",
 "status": "upcoming",
-"seen_at": 1798290591.5711563,
+"seen_at": 1798291822.5436785,
 "arab": {},
 "names": []
 },
@@ -10415,7 +10420,7 @@
 "type": "Online",
 "prize": "2500",
 "status": "upcoming",
-"seen_at": 1798290591.5738084,
+"seen_at": 1798291822.546892,
 "arab": {},
 "names": []
 },
@@ -10433,7 +10438,7 @@
 "type": "Online",
 "prize": "19500",
 "status": "upcoming",
-"seen_at": 1798290591.578917,
+"seen_at": 1798291822.5530193,
 "arab": {},
 "names": []
 },
@@ -10451,7 +10456,7 @@
 "type": "Online",
 "prize": "19500",
 "status": "upcoming",
-"seen_at": 1798290591.5838895,
+"seen_at": 1798291822.5591462,
 "arab": {},
 "names": []
 },
@@ -10469,7 +10474,7 @@
 "type": "Online",
 "prize": "4750",
 "status": "upcoming",
-"seen_at": 1798290591.5865939,
+"seen_at": 1798291822.5624063,
 "arab": {},
 "names": []
 },
@@ -10487,7 +10492,7 @@
 "type": "Online",
 "prize": "19500",
 "status": "upcoming",
-"seen_at": 1798290591.5916724,
+"seen_at": 1798291822.5684586,
 "arab": {},
 "names": []
 },
@@ -10505,7 +10510,7 @@
 "type": "Online",
 "prize": "19500",
 "status": "upcoming",
-"seen_at": 1798290591.5967562,
+"seen_at": 1798291822.5744672,
 "arab": {},
 "names": []
 },
@@ -10523,7 +10528,7 @@
 "type": "Online",
 "prize": "4750",
 "status": "upcoming",
-"seen_at": 1798290591.5994618,
+"seen_at": 1798291822.5776515,
 "arab": {},
 "names": []
 },
@@ -10544,7 +10549,7 @@
 "type": "Offline",
 "prize": "",
 "status": "upcoming",
-"seen_at": 1798288325.0653188,
+"seen_at": 1798291877.6058795,
 "arab": {
 "Karmine Corp": [
 "SkewMond"
@@ -10590,7 +10595,7 @@
 "type": "Online/Offline",
 "prize": "55,800,000",
 "status": "ongoing",
-"seen_at": 1798290601.6970277,
+"seen_at": 1798291832.6658988,
 "arab": {},
 "names": [
 "Doom Slayer",
@@ -10615,7 +10620,7 @@
 "type": "Offline",
 "prize": "150,000",
 "status": "upcoming",
-"seen_at": 1798290576.7120776,
+"seen_at": 1798291807.6816027,
 "arab": {},
 "names": []
 },
@@ -10633,7 +10638,7 @@
 "type": "Online & Offline",
 "prize": "",
 "status": "upcoming",
-"seen_at": 1798288325.0847437,
+"seen_at": 1798291877.6312172,
 "arab": {},
 "names": [
 "Secret Whales",
@@ -10695,7 +10700,7 @@
 "type": "Offline",
 "prize": "",
 "status": "upcoming",
-"seen_at": 1798288325.0095334,
+"seen_at": 1798291877.5326262,
 "arab": {},
 "names": [
 "BRION",
@@ -10811,7 +10816,7 @@
 "type": "Offline",
 "prize": "1,000,000",
 "status": "concluded",
-"seen_at": 1798290576.8913631,
+"seen_at": 1798291807.8555753,
 "arab": {
 "Team Falcons": []
 },
@@ -10914,7 +10919,7 @@
 "type": "Online",
 "prize": "",
 "status": "upcoming",
-"seen_at": 1798290651.6916645,
+"seen_at": 1798291872.6307385,
 "arab": {},
 "names": []
 },
@@ -10950,7 +10955,7 @@
 "type": "Online",
 "prize": "",
 "status": "upcoming",
-"seen_at": 1798290651.6697922,
+"seen_at": 1798291872.6082635,
 "arab": {},
 "names": []
 },
@@ -10968,7 +10973,7 @@
 "type": "Online",
 "prize": "",
 "status": "upcoming",
-"seen_at": 1798290651.6781526,
+"seen_at": 1798291872.6168714,
 "arab": {},
 "names": []
 },
@@ -10986,7 +10991,7 @@
 "type": "Online",
 "prize": "",
 "status": "upcoming",
-"seen_at": 1798290651.6858547,
+"seen_at": 1798291872.6247983,
 "arab": {},
 "names": []
 },
@@ -11004,7 +11009,7 @@
 "type": "Online",
 "prize": "",
 "status": "upcoming",
-"seen_at": 1798290651.6990654,
+"seen_at": 1798291872.6383731,
 "arab": {},
 "names": []
 },
@@ -11022,7 +11027,7 @@
 "type": "Online",
 "prize": "",
 "status": "upcoming",
-"seen_at": 1798290651.7075915,
+"seen_at": 1798291872.6468153,
 "arab": {},
 "names": []
 },
@@ -11040,7 +11045,7 @@
 "type": "Offline",
 "prize": "1,250,000",
 "status": "upcoming",
-"seen_at": 1798290576.698379,
+"seen_at": 1798291807.668294,
 "arab": {},
 "names": [
 "Fnatic",
@@ -11081,7 +11086,7 @@
 "type": "Offline",
 "prize": "3100000",
 "status": "ongoing",
-"seen_at": 1798288330.0139642,
+"seen_at": 1798291882.55152,
 "arab": {},
 "names": [
 "Nongshim Redforce",
@@ -11143,7 +11148,7 @@
 "type": "Offline",
 "prize": "500500",
 "status": "upcoming",
-"seen_at": 1798290621.593976,
+"seen_at": 1798291852.546865,
 "arab": {},
 "names": []
 },
@@ -11161,7 +11166,7 @@
 "type": "Online",
 "prize": "18300",
 "status": "upcoming",
-"seen_at": 1798290621.6104937,
+"seen_at": 1798291852.566891,
 "arab": {},
 "names": [
 "Wolves Esports"
@@ -11184,7 +11189,7 @@
 "type": "Online",
 "prize": "40800",
 "status": "upcoming",
-"seen_at": 1798290621.6364355,
+"seen_at": 1798291852.5983987,
 "arab": {
 "Team Vitality": [
 "nass"
@@ -11220,7 +11225,7 @@
 "type": "Online",
 "prize": "27300",
 "status": "upcoming",
-"seen_at": 1798290621.6547716,
+"seen_at": 1798291852.6194017,
 "arab": {
 "Team Falcons": [],
 "Twisted Minds": [],
@@ -11246,7 +11251,7 @@
 "type": "Online",
 "prize": "40800",
 "status": "upcoming",
-"seen_at": 1798290621.6832297,
+"seen_at": 1798291852.6521285,
 "arab": {},
 "names": [
 "Gen.G Mobil1 Racing",
@@ -11271,7 +11276,7 @@
 "type": "Online",
 "prize": "27300",
 "status": "upcoming",
-"seen_at": 1798290621.7002425,
+"seen_at": 1798291852.670101,
 "arab": {},
 "names": [
 "PWR",
@@ -11292,7 +11297,7 @@
 "type": "Online",
 "prize": "27300",
 "status": "upcoming",
-"seen_at": 1798290621.7139435,
+"seen_at": 1798291852.6850882,
 "arab": {},
 "names": [
 "FaZe Clan",
@@ -11314,7 +11319,7 @@
 "type": "Online",
 "prize": "18300",
 "status": "upcoming",
-"seen_at": 1798290621.727444,
+"seen_at": 1798291852.7000957,
 "arab": {},
 "names": [
 "Pioneers"
@@ -11334,7 +11339,7 @@
 "type": "Online",
 "prize": "20000",
 "status": "upcoming",
-"seen_at": 1798290621.7357297,
+"seen_at": 1798291852.7092533,
 "arab": {},
 "names": []
 },
@@ -11352,7 +11357,7 @@
 "type": "Online",
 "prize": "",
 "status": "upcoming",
-"seen_at": 1798290621.7759523,
+"seen_at": 1798291852.754505,
 "arab": {},
 "names": []
 },
@@ -11370,7 +11375,7 @@
 "type": "Offline",
 "prize": "",
 "status": "upcoming",
-"seen_at": 1798290646.607682,
+"seen_at": 1798291867.558756,
 "arab": {},
 "names": [
 "T1",
@@ -11419,7 +11424,7 @@
 "type": "Online & Offline",
 "prize": "",
 "status": "upcoming",
-"seen_at": 1798288325.0946836,
+"seen_at": 1798291877.6444075,
 "arab": {},
 "names": [
 "Fukuoka SoftBank HAWKS gaming",
@@ -11441,7 +11446,7 @@
 "type": "Online",
 "prize": "",
 "status": "upcoming",
-"seen_at": 1798288330.0014021,
+"seen_at": 1798291882.5324068,
 "arab": {},
 "names": []
 },
@@ -11459,7 +11464,7 @@
 "type": "Online",
 "prize": "",
 "status": "upcoming",
-"seen_at": 1798290651.7152588,
+"seen_at": 1798291872.6544302,
 "arab": {},
 "names": []
 },
@@ -11498,7 +11503,7 @@
 "type": "Offline",
 "prize": "",
 "status": "upcoming",
-"seen_at": 1798290646.56572,
+"seen_at": 1798291867.5155728,
 "arab": {
 "Sentinels": [
 "johnqt"
@@ -11536,7 +11541,7 @@
 "type": "Offline",
 "prize": "",
 "status": "upcoming",
-"seen_at": 1798290646.579416,
+"seen_at": 1798291867.52957,
 "arab": {},
 "names": [
 "TYLOO",
@@ -11571,7 +11576,7 @@
 "type": "Offline",
 "prize": "",
 "status": "upcoming",
-"seen_at": 1798290646.5933335,
+"seen_at": 1798291867.543586,
 "arab": {
 "Karmine Corp": [
 "Avez"
@@ -11597,7 +11602,7 @@
 ]
 }
 },
-"idx": 18,
+"idx": 4,
 "players": {
 "counterstrike": [
 "0samas",
@@ -13775,7 +13780,7 @@
 "dota2": 1798288161.9764347,
 "leagueoflegends": 1798289362.969759,
 "rocketleague": 1798290561.54966,
-"pubgmobile": 1798269969.7734292,
+"pubgmobile": 1798291761.5133588,
 "pubg": 1798271169.2031486,
 "apexlegends": 1798272369.3304806,
 "overwatch": 1798273571.4431674,
@@ -13790,7 +13795,7 @@
 "deadlock": 1798284369.777805,
 "marvelrivals": 1798285569.5718508
 },
-"pidx": 1772,
+"pidx": 1773,
 "seeded": [
 "counterstrike",
 "valorant",
