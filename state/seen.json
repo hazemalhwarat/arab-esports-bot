@@ -1496,7 +1496,8 @@
 "4e15dea14234d1ab": 1798397273.3706713,
 "d1d7072ab63e3039": 1798400872.8362465,
 "05aa86f9fd3fa555": 1798419500.1972399,
-"498fecf52681603d": 1798426698.2546566
+"498fecf52681603d": 1798426698.2546566,
+"aa8b5b9cad4591e8": 1798432697.947682
 },
 "titles": [
 [
@@ -7146,10 +7147,13 @@
 [
 "الذكاء الاصطناعي يعيد تشكيل مستقبل صناعه الالعاب الالكترونيه جريده المدينه",
 1798426698.2546566
+],
+[
+"your rivals grind could lead to the esports nations cup 2027",
+1798432697.947682
 ]
 ],
 "recent": [
-"Team Falcons Top 2026 Esports Earnings With $7.05M",
 "#قطاع الرياضات الإلكترونية",
 "Media City Qatar Esports Forum, powered by SNRG, returns with expanded programme",
 "Media City Qatar Unveils Program for 3rd Esports Forum",
@@ -7208,9 +7212,10 @@
 "أحمد المطيري... الرابع عالمياً في مسار الألعاب والرياضات الإلكترونية",
 "Roblox Game RIVALS Joins eSports Nations Cup 2027",
 "🔁 Overwatch: zcx (الكويت) من بدون فريق إلى Newgens",
-"🔁 Valorant: Golden (?) من Twisted Minds Orchid إلى بدون فريق"
+"🔁 Valorant: Golden (?) من Twisted Minds Orchid إلى بدون فريق",
+"Your RIVALS Grind Could Lead to the Esports Nations Cup 2027"
 ],
-"lq_index": 15,
+"lq_index": 2,
 "lq_seeded": [
 "rocketleague",
 "pubgmobile",
@@ -11904,7 +11909,7 @@
 ]
 }
 },
-"idx": 1,
+"idx": 6,
 "players": {
 "counterstrike": [
 "0samas",
@@ -14098,7 +14103,7 @@
 "deadlock": 1798348755.49523,
 "marvelrivals": 1798349958.219895
 },
-"pidx": 1894,
+"pidx": 1895,
 "seeded": [
 "counterstrike",
 "valorant",
