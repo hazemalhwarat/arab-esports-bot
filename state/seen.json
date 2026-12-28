@@ -1525,7 +1525,13 @@
 "dd29f8bb20825280": 1798479241.8844516,
 "ad0141b038a91025": 1798480441.1152153,
 "549364854bbe90c9": 1798480441.1152153,
-"2708c5bc8954db79": 1798480441.1152153
+"2708c5bc8954db79": 1798480441.1152153,
+"b6c439e92f2ac573": 1798481641.8331811,
+"98f063d7b03a749e": 1798481641.8331811,
+"04efb4ea3d9dfe3b": 1798481641.8331811,
+"a494e84446ad8c31": 1798481641.8331811,
+"1a348f41e86ed592": 1798481641.8331811,
+"1149cfe25cc52d7b": 1798481641.8331811
 },
 "titles": [
 [
@@ -7291,6 +7297,30 @@
 [
 "لعبه clair obscur expedition 33 مازالت قادمه للسويتش2 بحسب مسرب اخبار",
 1798480441.1152153
+],
+[
+"عاصم منصور حجب الالعاب الالكترونيه لا يكفي لحمايه النشء من مخاطرها",
+1798481641.8331811
+],
+[
+"هل يتخلي اصدار halo التالي عن محرك unreal engine",
+1798481641.8331811
+],
+[
+"مدينتان سعوديتان في مؤشر المدن الرياضيه لاول مره كيف تدعم البطولات السياحه",
+1798481641.8331811
+],
+[
+"مشروع لعبه gang of dragon كان بمرحله الالفا قبل اغلاق فريق التطوير خلفه",
+1798481641.8331811
+],
+[
+"استوديوهات pm studios لم تفكر ابدا باصدار العابها علي الgame key cards للسويتش2 وتراها غير مرغوبه من اللاعبين",
+1798481641.8331811
+],
+[
+"فريق التطوير monolith soft فخور باصداره 6 مشاريع للسويتش2 خلال العام الحالي 2026",
+1798481641.8331811
 ]
 ],
 "recent": [
@@ -7355,7 +7385,7 @@
 "🔁 Overwatch: JaeWoo (?) من Twisted Minds إلى بدون فريق",
 "Roster Team Falcons MENA at the 2027 M8 World Championship"
 ],
-"lq_index": 7,
+"lq_index": 13,
 "lq_seeded": [
 "rocketleague",
 "pubgmobile",
@@ -7395,7 +7425,7 @@
 "type": "Offline",
 "prize": "1,000,000",
 "status": "upcoming",
-"seen_at": 1798480501.7625067,
+"seen_at": 1798481733.3667665,
 "arab": {
 "Team Falcons": []
 },
@@ -7432,7 +7462,7 @@
 "type": "Offline",
 "prize": "1,250,000",
 "status": "upcoming",
-"seen_at": 1798480501.7887654,
+"seen_at": 1798481733.3925207,
 "arab": {},
 "names": []
 },
@@ -7452,7 +7482,7 @@
 "type": "Offline",
 "prize": "1,000,000",
 "status": "upcoming",
-"seen_at": 1798480501.8133385,
+"seen_at": 1798481733.4170747,
 "arab": {
 "Team Falcons": []
 },
@@ -7526,7 +7556,7 @@
 "type": "Offline",
 "prize": "1,250,000",
 "status": "concluded",
-"seen_at": 1798480501.875412,
+"seen_at": 1798481733.478749,
 "arab": {
 "Team Falcons": []
 },
@@ -7565,7 +7595,7 @@
 "Lynn Vision Gaming"
 ],
 "matches_seeded": true,
-"pp_at": 1798475769.088503
+"pp_at": 1798481769.6183057
 },
 "counterstrike:Stake Ranked/Episode 6": {
 "wiki": "counterstrike",
@@ -7581,7 +7611,7 @@
 "type": "Offline",
 "prize": "100,000",
 "status": "concluded",
-"seen_at": 1798480501.8964386,
+"seen_at": 1798481733.499756,
 "arab": {},
 "names": [
 "Luminosity",
@@ -7642,7 +7672,7 @@
 "type": "Offline",
 "prize": "1,250,000",
 "status": "done",
-"seen_at": 1798480501.944468,
+"seen_at": 1798481733.5470695,
 "arab": {
 "Team Falcons": []
 },
@@ -7679,7 +7709,7 @@
 "type": "Offline",
 "prize": "1,250,000",
 "status": "concluded",
-"seen_at": 1798480501.9826248,
+"seen_at": 1798481733.5849464,
 "arab": {},
 "names": [
 "Team Spirit",
@@ -7714,7 +7744,7 @@
 "type": "Offline",
 "prize": "100,000",
 "status": "concluded",
-"seen_at": 1798480502.0023077,
+"seen_at": 1798481733.6048446,
 "arab": {},
 "names": [
 "IC Esports",
@@ -7742,7 +7772,7 @@
 "type": "Offline",
 "prize": "100,000",
 "status": "concluded",
-"seen_at": 1798480502.0200071,
+"seen_at": 1798481733.6225195,
 "arab": {},
 "names": [
 "BIG",
@@ -7771,7 +7801,7 @@
 "type": "Offline",
 "prize": "1,000,000",
 "status": "done",
-"seen_at": 1798480502.0364878,
+"seen_at": 1798481733.638755,
 "arab": {
 "Team Falcons": []
 },
@@ -8971,7 +9001,7 @@
 "type": "Offline",
 "prize": "1,000,000",
 "status": "ongoing",
-"seen_at": 1798480536.566669,
+"seen_at": 1798481830.2284641,
 "arab": {
 "Team Falcons PH": [],
 "Team falcons": [],
@@ -9046,7 +9076,7 @@
 "type": "Online",
 "prize": "",
 "status": "upcoming",
-"seen_at": 1798478187.5652483,
+"seen_at": 1798481862.721493,
 "arab": {},
 "names": [
 "Stellar Esport",
@@ -9071,7 +9101,7 @@
 "type": "Offline",
 "prize": "533000",
 "status": "ongoing",
-"seen_at": 1798480516.5705626,
+"seen_at": 1798481810.2519143,
 "arab": {},
 "names": []
 },
@@ -9149,7 +9179,7 @@
 "type": "Offline",
 "prize": "1,000,000",
 "status": "ongoing",
-"seen_at": 1798480526.6321988,
+"seen_at": 1798481820.2975104,
 "arab": {
 "Geekay Esports": [],
 "Natus Vincere": [
@@ -9284,7 +9314,7 @@
 "type": "Online/Offline",
 "prize": "",
 "status": "ongoing",
-"seen_at": 1798480491.5347471,
+"seen_at": 1798481692.2008283,
 "arab": {
 "tx": []
 },
@@ -9303,7 +9333,7 @@
 "fv"
 ],
 "matches_seeded": true,
-"pp_at": 1798475727.8537662
+"pp_at": 1798481728.3624945
 },
 "callofduty:Call of Duty League/Season 8/Stage 1/Minor 1": {
 "wiki": "callofduty",
@@ -9486,7 +9516,7 @@
 "type": "Online/Offline",
 "prize": "",
 "status": "ongoing",
-"seen_at": 1798480491.5400064,
+"seen_at": 1798481692.206051,
 "arab": {},
 "names": []
 },
@@ -9824,7 +9854,7 @@
 "type": "Offline",
 "prize": "252,000",
 "status": "upcoming",
-"seen_at": 1798480516.5349035,
+"seen_at": 1798481810.216809,
 "arab": {},
 "names": []
 },
@@ -9972,7 +10002,7 @@
 "type": "Offline",
 "prize": "",
 "status": "ongoing",
-"seen_at": 1798480491.5303752,
+"seen_at": 1798481692.196626,
 "arab": {},
 "names": []
 },
@@ -10171,7 +10201,7 @@
 "type": "Online/Offline",
 "prize": "1,500,000",
 "status": "ongoing",
-"seen_at": 1798480546.7424712,
+"seen_at": 1798481840.405875,
 "arab": {
 "Team Falcons": [],
 "Twisted Minds": [],
@@ -10296,7 +10326,7 @@
 "type": "Offline",
 "prize": "12,000,000",
 "status": "upcoming",
-"seen_at": 1798480526.5646582,
+"seen_at": 1798481820.2283175,
 "arab": {},
 "names": [
 "AG Super Play",
@@ -10369,7 +10399,7 @@
 "type": "Online",
 "prize": "20000",
 "status": "upcoming",
-"seen_at": 1798480491.5284388,
+"seen_at": 1798481692.1947637,
 "arab": {},
 "names": [
 "bm80",
@@ -10745,7 +10775,7 @@
 "type": "Offline",
 "prize": "1,250,000",
 "status": "upcoming",
-"seen_at": 1798480501.8385444,
+"seen_at": 1798481733.44251,
 "arab": {},
 "names": [
 "1w Team",
@@ -10830,7 +10860,7 @@
 "type": "Online",
 "prize": "10000",
 "status": "upcoming",
-"seen_at": 1798480516.5432117,
+"seen_at": 1798481810.2250562,
 "arab": {},
 "names": []
 },
@@ -10848,7 +10878,7 @@
 "type": "Online",
 "prize": "2500",
 "status": "upcoming",
-"seen_at": 1798480516.545606,
+"seen_at": 1798481810.2274303,
 "arab": {},
 "names": []
 },
@@ -10866,7 +10896,7 @@
 "type": "Online",
 "prize": "2500",
 "status": "upcoming",
-"seen_at": 1798480516.548006,
+"seen_at": 1798481810.2297428,
 "arab": {},
 "names": []
 },
@@ -10884,7 +10914,7 @@
 "type": "Online",
 "prize": "19500",
 "status": "upcoming",
-"seen_at": 1798480516.5526276,
+"seen_at": 1798481810.2343092,
 "arab": {},
 "names": []
 },
@@ -10902,7 +10932,7 @@
 "type": "Online",
 "prize": "19500",
 "status": "upcoming",
-"seen_at": 1798480516.5570366,
+"seen_at": 1798481810.2386699,
 "arab": {},
 "names": []
 },
@@ -10920,7 +10950,7 @@
 "type": "Online",
 "prize": "4750",
 "status": "upcoming",
-"seen_at": 1798480516.5595055,
+"seen_at": 1798481810.2410603,
 "arab": {},
 "names": []
 },
@@ -10938,7 +10968,7 @@
 "type": "Online",
 "prize": "19500",
 "status": "upcoming",
-"seen_at": 1798480516.5640814,
+"seen_at": 1798481810.2456307,
 "arab": {},
 "names": []
 },
@@ -10956,7 +10986,7 @@
 "type": "Online",
 "prize": "19500",
 "status": "upcoming",
-"seen_at": 1798480516.5685425,
+"seen_at": 1798481810.2500582,
 "arab": {},
 "names": []
 },
@@ -11041,7 +11071,7 @@
 "type": "Online/Offline",
 "prize": "55,800,000",
 "status": "ongoing",
-"seen_at": 1798480526.6615152,
+"seen_at": 1798481820.328155,
 "arab": {},
 "names": [
 "Doom Slayer",
@@ -11066,7 +11096,7 @@
 "type": "Offline",
 "prize": "150,000",
 "status": "upcoming",
-"seen_at": 1798480501.7420142,
+"seen_at": 1798481733.3465648,
 "arab": {},
 "names": []
 },
@@ -11263,7 +11293,7 @@
 "type": "Offline",
 "prize": "1,000,000",
 "status": "concluded",
-"seen_at": 1798480501.914026,
+"seen_at": 1798481733.5171611,
 "arab": {
 "Team Falcons": []
 },
@@ -11278,7 +11308,7 @@
 "FUT Esports"
 ],
 "matches_seeded": true,
-"pp_at": 1798475804.7667654
+"pp_at": 1798481805.2858622
 },
 "dota2:DreamLeague/31/Eastern Europe": {
 "wiki": "dota2",
@@ -11492,7 +11522,7 @@
 "type": "Offline",
 "prize": "1,250,000",
 "status": "upcoming",
-"seen_at": 1798480501.7295303,
+"seen_at": 1798481733.3340266,
 "arab": {},
 "names": [
 "Fnatic",
@@ -11568,7 +11598,7 @@
 "type": "Online",
 "prize": "",
 "status": "ongoing",
-"seen_at": 1798477057.3327,
+"seen_at": 1798481855.2039125,
 "arab": {},
 "names": [
 "Trace Esports",
@@ -11595,7 +11625,7 @@
 "type": "Offline",
 "prize": "500500",
 "status": "upcoming",
-"seen_at": 1798480546.5629349,
+"seen_at": 1798481840.22741,
 "arab": {},
 "names": []
 },
@@ -11613,7 +11643,7 @@
 "type": "Online",
 "prize": "18300",
 "status": "upcoming",
-"seen_at": 1798480546.5777228,
+"seen_at": 1798481840.242379,
 "arab": {},
 "names": [
 "Wolves Esports"
@@ -11636,7 +11666,7 @@
 "type": "Online",
 "prize": "40800",
 "status": "upcoming",
-"seen_at": 1798480546.6015506,
+"seen_at": 1798481840.2665815,
 "arab": {
 "Team Vitality": [
 "nass"
@@ -11672,7 +11702,7 @@
 "type": "Online",
 "prize": "27300",
 "status": "upcoming",
-"seen_at": 1798480546.61865,
+"seen_at": 1798481840.283314,
 "arab": {
 "Team Falcons": [],
 "Twisted Minds": [],
@@ -11698,7 +11728,7 @@
 "type": "Online",
 "prize": "40800",
 "status": "upcoming",
-"seen_at": 1798480546.6447031,
+"seen_at": 1798481840.308935,
 "arab": {},
 "names": [
 "Gen.G Mobil1 Racing",
@@ -11723,7 +11753,7 @@
 "type": "Online",
 "prize": "27300",
 "status": "upcoming",
-"seen_at": 1798480546.659896,
+"seen_at": 1798481840.3240054,
 "arab": {},
 "names": [
 "PWR",
@@ -11744,7 +11774,7 @@
 "type": "Online",
 "prize": "27300",
 "status": "upcoming",
-"seen_at": 1798480546.672679,
+"seen_at": 1798481840.3366334,
 "arab": {},
 "names": [
 "FaZe Clan",
@@ -11766,7 +11796,7 @@
 "type": "Online",
 "prize": "18300",
 "status": "upcoming",
-"seen_at": 1798480546.6854105,
+"seen_at": 1798481840.3492808,
 "arab": {},
 "names": [
 "Pioneers"
@@ -11786,7 +11816,7 @@
 "type": "Online",
 "prize": "20000",
 "status": "upcoming",
-"seen_at": 1798480546.693234,
+"seen_at": 1798481840.3569818,
 "arab": {},
 "names": []
 },
@@ -11804,7 +11834,7 @@
 "type": "Online",
 "prize": "",
 "status": "upcoming",
-"seen_at": 1798480546.730748,
+"seen_at": 1798481840.394394,
 "arab": {},
 "names": []
 },
@@ -12062,14 +12092,14 @@
 "type": "Offline",
 "prize": "",
 "status": "upcoming",
-"seen_at": 1798480526.5974247,
+"seen_at": 1798481820.261478,
 "arab": {},
 "names": [
 "Gangrocket"
 ]
 }
 },
-"idx": 7,
+"idx": 12,
 "players": {
 "counterstrike": [
 "0samas",
@@ -14261,9 +14291,9 @@
 "honorofkings": 1798478086.53749,
 "callofduty": 1798479287.2937937,
 "deadlock": 1798480486.5185115,
-"marvelrivals": 1798459825.7019315
+"marvelrivals": 1798481687.181843
 },
-"pidx": 1937,
+"pidx": 1938,
 "seeded": [
 "counterstrike",
 "valorant",
