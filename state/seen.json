@@ -1495,7 +1495,8 @@
 "7b9414bd5bdd8ef9": 1798396072.883677,
 "4e15dea14234d1ab": 1798397273.3706713,
 "d1d7072ab63e3039": 1798400872.8362465,
-"05aa86f9fd3fa555": 1798419500.1972399
+"05aa86f9fd3fa555": 1798419500.1972399,
+"498fecf52681603d": 1798426698.2546566
 },
 "titles": [
 [
@@ -7141,6 +7142,10 @@
 [
 "morocco to host africa flag football championships in june 2027",
 1798419500.1972399
+],
+[
+"الذكاء الاصطناعي يعيد تشكيل مستقبل صناعه الالعاب الالكترونيه جريده المدينه",
+1798426698.2546566
 ]
 ],
 "recent": [
@@ -7205,7 +7210,7 @@
 "🔁 Overwatch: zcx (الكويت) من بدون فريق إلى Newgens",
 "🔁 Valorant: Golden (?) من Twisted Minds Orchid إلى بدون فريق"
 ],
-"lq_index": 4,
+"lq_index": 10,
 "lq_seeded": [
 "rocketleague",
 "pubgmobile",
@@ -11899,7 +11904,7 @@
 ]
 }
 },
-"idx": 14,
+"idx": 0,
 "players": {
 "counterstrike": [
 "0samas",
@@ -14093,7 +14098,7 @@
 "deadlock": 1798348755.49523,
 "marvelrivals": 1798349958.219895
 },
-"pidx": 1889,
+"pidx": 1890,
 "seeded": [
 "counterstrike",
 "valorant",
