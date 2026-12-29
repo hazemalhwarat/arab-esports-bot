@@ -1549,7 +1549,8 @@
 "857c5f68f65f4c91": 1798518166.8857076,
 "2f5170ff4a0daf83": 1798521766.5096176,
 "97d2b13da6d206f4": 1798521766.5096176,
-"c4599dd4a20021e9": 1798524166.8066022
+"c4599dd4a20021e9": 1798524166.8066022,
+"de669dd1ee7b465b": 1798534399.3100054
 },
 "titles": [
 [
@@ -7411,10 +7412,13 @@
 [
 "ثقافي شوط سنام الرقمي يعزز حضور ثقافه الابل في عالم الالعاب الالكترونيه",
 1798524166.8066022
+],
+[
+"سعيد شرف الاستثمار والشراكات ركيزتان لتطوير الرياضات الالكترونيه",
+1798534399.3100054
 ]
 ],
 "recent": [
-"Three Nepali PUBG teams fly to Kazakhstan for Esports World Cup qualifiers",
 "Media City Qatar Esports Forum Sets Three-Day Programme",
 "المنتدى السعودي للإعلام يعيد جدولة نسخته السادسة إلى أكتوبر 2027 ببرنامج موسّع للذكاء الاصطناعي والرياضات الإلكترونية",
 "المنتدى السعودي للإعلام يعلن إعادة جدولة نسخته السادسة ببرنامج موسّع للذكاء الاصطناعي وصناعة المحتوى في الرياضات الإلكترونية",
@@ -7473,9 +7477,10 @@
 "Your RIVALS Grind Could Lead to the Esports Nations Cup 2027",
 "🔁 Overwatch: JaeWoo (?) من Twisted Minds إلى بدون فريق",
 "Roster Team Falcons MENA at the 2027 M8 World Championship",
-"🔁 Rocket League: Tyyrs (المغرب) من Oxalys Bunch إلى بدون فريق"
+"🔁 Rocket League: Tyyrs (المغرب) من Oxalys Bunch إلى بدون فريق",
+"سعيد شرف: الاستثمار والشراكات ركيزتان لتطوير الرياضات الإلكترونية"
 ],
-"lq_index": 17,
+"lq_index": 4,
 "lq_seeded": [
 "rocketleague",
 "pubgmobile",
@@ -12228,7 +12233,7 @@
 ]
 }
 },
-"idx": 9,
+"idx": 14,
 "players": {
 "counterstrike": [
 "0samas",
@@ -14422,7 +14427,7 @@
 "deadlock": 1798524212.2035878,
 "marvelrivals": 1798503550.1485126
 },
-"pidx": 1983,
+"pidx": 1984,
 "seeded": [
 "counterstrike",
 "valorant",
