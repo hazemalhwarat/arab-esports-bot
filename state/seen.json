@@ -1668,7 +1668,9 @@
 "234e038742018291": 1798783213.1022775,
 "dd7bdec79206dd96": 1798784412.6523921,
 "51a42ec9a8778b71": 1798784412.6523921,
-"faa55d9a957e5499": 1798785612.7018728
+"faa55d9a957e5499": 1798785612.7018728,
+"0856b81a790b2984": 1798786813.017716,
+"f8f8c79b0fb22783": 1798786813.017716
 },
 "titles": [
 [
@@ -8006,6 +8008,14 @@
 [
 "الاعلانات التلفزيونيه للعبه stranger than heaven من اليابان",
 1798785612.7018728
+],
+[
+"رسمه فنيه جديده لمشروع لعبه gen atlus من استوديوهات gen design مطورو العاب ico و shadow of the colossus",
+1798786813.017716
+],
+[
+"مبتكر سلسله العاب sly cooper يشير لتواصل سوني معه مؤخرا",
+1798786813.017716
 ]
 ],
 "recent": [
@@ -8070,7 +8080,7 @@
 "البطولة العربية للرياضات الالكترونية",
 "Mobile Legends Bang Bang: Team Falcons vs Team Yandex (BO1) - World Championship Group Stage"
 ],
-"lq_index": 7,
+"lq_index": 13,
 "lq_seeded": [
 "rocketleague",
 "pubgmobile",
@@ -13074,7 +13084,7 @@
 "names": []
 }
 },
-"idx": 7,
+"idx": 12,
 "players": {
 "counterstrike": [
 "0samas",
@@ -15268,7 +15278,7 @@
 "deadlock": 1798763409.0497832,
 "marvelrivals": 1798764608.4155078
 },
-"pidx": 2203,
+"pidx": 2204,
 "seeded": [
 "counterstrike",
 "valorant",
